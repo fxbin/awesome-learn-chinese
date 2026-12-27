@@ -1,6 +1,6 @@
 # I studied HSK 2.0. What should I review for HSK 3.0?
 
-**English** · [简体中文](study.zh-CN.md#hsk) · [日本語](study.ja.md#hsk) · [한국어](study.ko.md#hsk) · [Tiếng Việt](study.vi.md#hsk) · [ไทย](study.th.md#hsk) · [Bahasa Indonesia](study.id.md#hsk)
+**🇬🇧 English** · [🇨🇳 简体中文](study.zh-CN.md#hsk) · [🇯🇵 日本語](study.ja.md#hsk) · [🇰🇷 한국어](study.ko.md#hsk) · [🇻🇳 Tiếng Việt](study.vi.md#hsk) · [🇹🇭 ไทย](study.th.md#hsk) · [🇮🇩 Bahasa Indonesia](study.id.md#hsk)
 
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · [Downloads and fields](../DATA.md)
 

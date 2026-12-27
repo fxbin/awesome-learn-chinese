@@ -1,6 +1,6 @@
 # Awesome Learn Chinese · 生活・仕事・旅行で使う中国語
 
-[English](README.md) · [简体中文](README.zh-CN.md) · **日本語** · [한국어](README.ko.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md)
+[🇬🇧 English](README.md) · [🇨🇳 简体中文](README.zh-CN.md) · **🇯🇵 日本語** · [🇰🇷 한국어](README.ko.md) · [🇻🇳 Tiếng Việt](README.vi.md) · [🇹🇭 ไทย](README.th.md) · [🇮🇩 Bahasa Indonesia](README.id.md)
 
 [8つのテーマで練習](guides/study.ja.md) · [学習リソース一覧](RESOURCES.ja.md) · [出典とライセンス](SOURCES.md)
 

@@ -1,6 +1,6 @@
 # 学習リソース一覧 · Awesome Learn Chinese
 
-[English](RESOURCES.md) · [简体中文](RESOURCES.zh-CN.md) · **日本語** · [한국어](RESOURCES.ko.md) · [Tiếng Việt](RESOURCES.vi.md) · [ไทย](RESOURCES.th.md) · [Bahasa Indonesia](RESOURCES.id.md)
+[🇬🇧 English](RESOURCES.md) · [🇨🇳 简体中文](RESOURCES.zh-CN.md) · **🇯🇵 日本語** · [🇰🇷 한국어](RESOURCES.ko.md) · [🇻🇳 Tiếng Việt](RESOURCES.vi.md) · [🇹🇭 ไทย](RESOURCES.th.md) · [🇮🇩 Bahasa Indonesia](RESOURCES.id.md)
 
 [ホーム](README.ja.md) · [8つのテーマで練習](guides/study.ja.md) · [出典とライセンス](SOURCES.md)
 

@@ -1,6 +1,6 @@
 # คลังสื่อการเรียน · Awesome Learn Chinese
 
-[English](RESOURCES.md) · [简体中文](RESOURCES.zh-CN.md) · [日本語](RESOURCES.ja.md) · [한국어](RESOURCES.ko.md) · [Tiếng Việt](RESOURCES.vi.md) · **ไทย** · [Bahasa Indonesia](RESOURCES.id.md)
+[🇬🇧 English](RESOURCES.md) · [🇨🇳 简体中文](RESOURCES.zh-CN.md) · [🇯🇵 日本語](RESOURCES.ja.md) · [🇰🇷 한국어](RESOURCES.ko.md) · [🇻🇳 Tiếng Việt](RESOURCES.vi.md) · **🇹🇭 ไทย** · [🇮🇩 Bahasa Indonesia](RESOURCES.id.md)
 
 [หน้าหลัก](README.th.md) · [แบบฝึก 8 หัวข้อ](guides/study.th.md) · [แหล่งที่มาและสิทธิ์ใช้งาน](SOURCES.md)
 

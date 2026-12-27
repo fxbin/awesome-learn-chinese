@@ -1,6 +1,6 @@
 # Business Chinese · 商务中文
 
-**English** · [简体中文](study.zh-CN.md#business) · [日本語](study.ja.md#business) · [한국어](study.ko.md#business) · [Tiếng Việt](study.vi.md#business) · [ไทย](study.th.md#business) · [Bahasa Indonesia](study.id.md#business)
+**🇬🇧 English** · [🇨🇳 简体中文](study.zh-CN.md#business) · [🇯🇵 日本語](study.ja.md#business) · [🇰🇷 한국어](study.ko.md#business) · [🇻🇳 Tiếng Việt](study.vi.md#business) · [🇹🇭 ไทย](study.th.md#business) · [🇮🇩 Bahasa Indonesia](study.id.md#business)
 
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · Intermediate · 15 minutes
 

@@ -1,6 +1,6 @@
 # Awesome Learn Chinese · ภาษาจีนในชีวิตประจำวัน ธุรกิจ และการเดินทาง
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Tiếng Việt](README.vi.md) · **ไทย** · [Bahasa Indonesia](README.id.md)
+[🇬🇧 English](README.md) · [🇨🇳 简体中文](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇻🇳 Tiếng Việt](README.vi.md) · **🇹🇭 ไทย** · [🇮🇩 Bahasa Indonesia](README.id.md)
 
 [แบบฝึก 8 หัวข้อ](guides/study.th.md) · [คลังสื่อการเรียน](RESOURCES.th.md) · [แหล่งที่มาและสิทธิ์ใช้งาน](SOURCES.md)
 

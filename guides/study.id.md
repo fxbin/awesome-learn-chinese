@@ -1,6 +1,6 @@
 # 8 topik latihan · Awesome Learn Chinese
 
-[English](../README.md) · [简体中文](study.zh-CN.md) · [日本語](study.ja.md) · [한국어](study.ko.md) · [Tiếng Việt](study.vi.md) · [ไทย](study.th.md) · **Bahasa Indonesia**
+[🇬🇧 English](../README.md) · [🇨🇳 简体中文](study.zh-CN.md) · [🇯🇵 日本語](study.ja.md) · [🇰🇷 한국어](study.ko.md) · [🇻🇳 Tiếng Việt](study.vi.md) · [🇹🇭 ไทย](study.th.md) · **🇮🇩 Bahasa Indonesia**
 
 [Beranda](../README.id.md) · [Direktori sumber belajar](../RESOURCES.id.md) · [Sumber dan lisensi](../SOURCES.md)
 
@@ -65,7 +65,7 @@ Sumber kalimat Mandarin pertama · [Tatoeba #400186 · sysko](https://tatoeba.or
 
 [Kembali ke daftar isi](#units) · [Versi lengkap bahasa Inggris](daily.md)
 
-[English](daily.md) · [简体中文](study.zh-CN.md#daily) · [日本語](study.ja.md#daily) · [한국어](study.ko.md#daily) · [Tiếng Việt](study.vi.md#daily) · [ไทย](study.th.md#daily) · **Bahasa Indonesia**
+[🇬🇧 English](daily.md) · [🇨🇳 简体中文](study.zh-CN.md#daily) · [🇯🇵 日本語](study.ja.md#daily) · [🇰🇷 한국어](study.ko.md#daily) · [🇻🇳 Tiếng Việt](study.vi.md#daily) · [🇹🇭 ไทย](study.th.md#daily) · **🇮🇩 Bahasa Indonesia**
 
 <a id="business" name="business"></a>
 
@@ -117,7 +117,7 @@ Sumber kalimat Mandarin pertama · [Tatoeba #343891 · fucongcong](https://tatoe
 
 [Kembali ke daftar isi](#units) · [Versi lengkap bahasa Inggris](business.md)
 
-[English](business.md) · [简体中文](study.zh-CN.md#business) · [日本語](study.ja.md#business) · [한국어](study.ko.md#business) · [Tiếng Việt](study.vi.md#business) · [ไทย](study.th.md#business) · **Bahasa Indonesia**
+[🇬🇧 English](business.md) · [🇨🇳 简体中文](study.zh-CN.md#business) · [🇯🇵 日本語](study.ja.md#business) · [🇰🇷 한국어](study.ko.md#business) · [🇻🇳 Tiếng Việt](study.vi.md#business) · [🇹🇭 ไทย](study.th.md#business) · **🇮🇩 Bahasa Indonesia**
 
 <a id="travel" name="travel"></a>
 
@@ -172,7 +172,7 @@ Pemeriksaan tiket ke Nanjing Selatan berakhir pukul 14.30. 几点 menanyakan puk
 
 [Kembali ke daftar isi](#units) · [Versi lengkap bahasa Inggris](travel.md)
 
-[English](travel.md) · [简体中文](study.zh-CN.md#travel) · [日本語](study.ja.md#travel) · [한국어](study.ko.md#travel) · [Tiếng Việt](study.vi.md#travel) · [ไทย](study.th.md#travel) · **Bahasa Indonesia**
+[🇬🇧 English](travel.md) · [🇨🇳 简体中文](study.zh-CN.md#travel) · [🇯🇵 日本語](study.ja.md#travel) · [🇰🇷 한국어](study.ko.md#travel) · [🇻🇳 Tiếng Việt](study.vi.md#travel) · [🇹🇭 ไทย](study.th.md#travel) · **🇮🇩 Bahasa Indonesia**
 
 <a id="sourcing" name="sourcing"></a>
 
@@ -217,7 +217,7 @@ A mensyaratkan 150 tas per warna. Dengan B tersisa 20 yuan, jadi biaya ekspres m
 
 [Kembali ke daftar isi](#units) · [Versi lengkap bahasa Inggris](sourcing.md)
 
-[English](sourcing.md) · [简体中文](study.zh-CN.md#sourcing) · [日本語](study.ja.md#sourcing) · [한국어](study.ko.md#sourcing) · [Tiếng Việt](study.vi.md#sourcing) · [ไทย](study.th.md#sourcing) · **Bahasa Indonesia**
+[🇬🇧 English](sourcing.md) · [🇨🇳 简体中文](study.zh-CN.md#sourcing) · [🇯🇵 日本語](study.ja.md#sourcing) · [🇰🇷 한국어](study.ko.md#sourcing) · [🇻🇳 Tiếng Việt](study.vi.md#sourcing) · [🇹🇭 ไทย](study.th.md#sourcing) · **🇮🇩 Bahasa Indonesia**
 
 <a id="living" name="living"></a>
 
@@ -266,7 +266,7 @@ Total A adalah 3.350 yuan. B memenuhi syarat biaya dan jarak. Tingkat kebisingan
 
 [Kembali ke daftar isi](#units) · [Versi lengkap bahasa Inggris](living.md)
 
-[English](living.md) · [简体中文](study.zh-CN.md#living) · [日本語](study.ja.md#living) · [한국어](study.ko.md#living) · [Tiếng Việt](study.vi.md#living) · [ไทย](study.th.md#living) · **Bahasa Indonesia**
+[🇬🇧 English](living.md) · [🇨🇳 简体中文](study.zh-CN.md#living) · [🇯🇵 日本語](study.ja.md#living) · [🇰🇷 한국어](study.ko.md#living) · [🇻🇳 Tiếng Việt](study.vi.md#living) · [🇹🇭 ไทย](study.th.md#living) · **🇮🇩 Bahasa Indonesia**
 
 <a id="hsk" name="hsk"></a>
 
@@ -310,7 +310,7 @@ Dari tingkat 4 lama ke tingkat 4 baru, 1.095 dari 1.978 bentuk kata sama. Dari 8
 
 [Kembali ke daftar isi](#units) · [Versi lengkap bahasa Inggris](hsk.md)
 
-[English](hsk.md) · [简体中文](study.zh-CN.md#hsk) · [日本語](study.ja.md#hsk) · [한국어](study.ko.md#hsk) · [Tiếng Việt](study.vi.md#hsk) · [ไทย](study.th.md#hsk) · **Bahasa Indonesia**
+[🇬🇧 English](hsk.md) · [🇨🇳 简体中文](study.zh-CN.md#hsk) · [🇯🇵 日本語](study.ja.md#hsk) · [🇰🇷 한국어](study.ko.md#hsk) · [🇻🇳 Tiếng Việt](study.vi.md#hsk) · [🇹🇭 ไทย](study.th.md#hsk) · **🇮🇩 Bahasa Indonesia**
 
 <a id="teaching" name="teaching"></a>
 
@@ -348,7 +348,7 @@ Beri satu poin untuk setiap tindakan. Tanyakan informasi yang kurang, periksa sy
 
 [Kembali ke daftar isi](#units) · [Versi lengkap bahasa Inggris](teaching.md)
 
-[English](teaching.md) · [简体中文](study.zh-CN.md#teaching) · [日本語](study.ja.md#teaching) · [한국어](study.ko.md#teaching) · [Tiếng Việt](study.vi.md#teaching) · [ไทย](study.th.md#teaching) · **Bahasa Indonesia**
+[🇬🇧 English](teaching.md) · [🇨🇳 简体中文](study.zh-CN.md#teaching) · [🇯🇵 日本語](study.ja.md#teaching) · [🇰🇷 한국어](study.ko.md#teaching) · [🇻🇳 Tiếng Việt](study.vi.md#teaching) · [🇹🇭 ไทย](study.th.md#teaching) · **🇮🇩 Bahasa Indonesia**
 
 <a id="writing" name="writing"></a>
 
@@ -372,4 +372,4 @@ Berkas pengenalan aksara tingkat 2 berisi 123 aksara. Filter tingkat menulis 2 d
 
 [Kembali ke daftar isi](#units) · [Versi lengkap bahasa Inggris](writing.md)
 
-[English](writing.md) · [简体中文](study.zh-CN.md#writing) · [日本語](study.ja.md#writing) · [한국어](study.ko.md#writing) · [Tiếng Việt](study.vi.md#writing) · [ไทย](study.th.md#writing) · **Bahasa Indonesia**
+[🇬🇧 English](writing.md) · [🇨🇳 简体中文](study.zh-CN.md#writing) · [🇯🇵 日本語](study.ja.md#writing) · [🇰🇷 한국어](study.ko.md#writing) · [🇻🇳 Tiếng Việt](study.vi.md#writing) · [🇹🇭 ไทย](study.th.md#writing) · **🇮🇩 Bahasa Indonesia**

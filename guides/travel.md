@@ -1,6 +1,6 @@
 # Travel Chinese · 旅游中文
 
-**English** · [简体中文](study.zh-CN.md#travel) · [日本語](study.ja.md#travel) · [한국어](study.ko.md#travel) · [Tiếng Việt](study.vi.md#travel) · [ไทย](study.th.md#travel) · [Bahasa Indonesia](study.id.md#travel)
+**🇬🇧 English** · [🇨🇳 简体中文](study.zh-CN.md#travel) · [🇯🇵 日本語](study.ja.md#travel) · [🇰🇷 한국어](study.ko.md#travel) · [🇻🇳 Tiếng Việt](study.vi.md#travel) · [🇹🇭 ไทย](study.th.md#travel) · [🇮🇩 Bahasa Indonesia](study.id.md#travel)
 
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · Beginner to intermediate · 10 minutes
 

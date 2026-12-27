@@ -1,6 +1,6 @@
 # Awesome Learn Chinese · 일상과 비즈니스, 여행에서 쓰는 중국어
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · **한국어** · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md)
+[🇬🇧 English](README.md) · [🇨🇳 简体中文](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · **🇰🇷 한국어** · [🇻🇳 Tiếng Việt](README.vi.md) · [🇹🇭 ไทย](README.th.md) · [🇮🇩 Bahasa Indonesia](README.id.md)
 
 [주제별 연습 8가지](guides/study.ko.md) · [학습 자료 모음](RESOURCES.ko.md) · [출처와 이용 조건](SOURCES.md)
 

@@ -1,6 +1,6 @@
 # 주제별 연습 8가지 · Awesome Learn Chinese
 
-[English](../README.md) · [简体中文](study.zh-CN.md) · [日本語](study.ja.md) · **한국어** · [Tiếng Việt](study.vi.md) · [ไทย](study.th.md) · [Bahasa Indonesia](study.id.md)
+[🇬🇧 English](../README.md) · [🇨🇳 简体中文](study.zh-CN.md) · [🇯🇵 日本語](study.ja.md) · **🇰🇷 한국어** · [🇻🇳 Tiếng Việt](study.vi.md) · [🇹🇭 ไทย](study.th.md) · [🇮🇩 Bahasa Indonesia](study.id.md)
 
 [홈](../README.ko.md) · [학습 자료 모음](../RESOURCES.ko.md) · [출처와 이용 조건](../SOURCES.md)
 
@@ -65,7 +65,7 @@
 
 [목차로](#units) · [영어 상세판](daily.md)
 
-[English](daily.md) · [简体中文](study.zh-CN.md#daily) · [日本語](study.ja.md#daily) · **한국어** · [Tiếng Việt](study.vi.md#daily) · [ไทย](study.th.md#daily) · [Bahasa Indonesia](study.id.md#daily)
+[🇬🇧 English](daily.md) · [🇨🇳 简体中文](study.zh-CN.md#daily) · [🇯🇵 日本語](study.ja.md#daily) · **🇰🇷 한국어** · [🇻🇳 Tiếng Việt](study.vi.md#daily) · [🇹🇭 ไทย](study.th.md#daily) · [🇮🇩 Bahasa Indonesia](study.id.md#daily)
 
 <a id="business" name="business"></a>
 
@@ -117,7 +117,7 @@
 
 [목차로](#units) · [영어 상세판](business.md)
 
-[English](business.md) · [简体中文](study.zh-CN.md#business) · [日本語](study.ja.md#business) · **한국어** · [Tiếng Việt](study.vi.md#business) · [ไทย](study.th.md#business) · [Bahasa Indonesia](study.id.md#business)
+[🇬🇧 English](business.md) · [🇨🇳 简体中文](study.zh-CN.md#business) · [🇯🇵 日本語](study.ja.md#business) · **🇰🇷 한국어** · [🇻🇳 Tiếng Việt](study.vi.md#business) · [🇹🇭 ไทย](study.th.md#business) · [🇮🇩 Bahasa Indonesia](study.id.md#business)
 
 <a id="travel" name="travel"></a>
 
@@ -172,7 +172,7 @@
 
 [목차로](#units) · [영어 상세판](travel.md)
 
-[English](travel.md) · [简体中文](study.zh-CN.md#travel) · [日本語](study.ja.md#travel) · **한국어** · [Tiếng Việt](study.vi.md#travel) · [ไทย](study.th.md#travel) · [Bahasa Indonesia](study.id.md#travel)
+[🇬🇧 English](travel.md) · [🇨🇳 简体中文](study.zh-CN.md#travel) · [🇯🇵 日本語](study.ja.md#travel) · **🇰🇷 한국어** · [🇻🇳 Tiếng Việt](study.vi.md#travel) · [🇹🇭 ไทย](study.th.md#travel) · [🇮🇩 Bahasa Indonesia](study.id.md#travel)
 
 <a id="sourcing" name="sourcing"></a>
 
@@ -217,7 +217,7 @@ A는 색상별로 150개 이상입니다. B는 20위안이 남아 급행료를 �
 
 [목차로](#units) · [영어 상세판](sourcing.md)
 
-[English](sourcing.md) · [简体中文](study.zh-CN.md#sourcing) · [日本語](study.ja.md#sourcing) · **한국어** · [Tiếng Việt](study.vi.md#sourcing) · [ไทย](study.th.md#sourcing) · [Bahasa Indonesia](study.id.md#sourcing)
+[🇬🇧 English](sourcing.md) · [🇨🇳 简体中文](study.zh-CN.md#sourcing) · [🇯🇵 日本語](study.ja.md#sourcing) · **🇰🇷 한국어** · [🇻🇳 Tiếng Việt](study.vi.md#sourcing) · [🇹🇭 ไทย](study.th.md#sourcing) · [🇮🇩 Bahasa Indonesia](study.id.md#sourcing)
 
 <a id="living" name="living"></a>
 
@@ -266,7 +266,7 @@ A는 총 3,350위안입니다. B는 비용과 거리 조건을 충족하지만 �
 
 [목차로](#units) · [영어 상세판](living.md)
 
-[English](living.md) · [简体中文](study.zh-CN.md#living) · [日本語](study.ja.md#living) · **한국어** · [Tiếng Việt](study.vi.md#living) · [ไทย](study.th.md#living) · [Bahasa Indonesia](study.id.md#living)
+[🇬🇧 English](living.md) · [🇨🇳 简体中文](study.zh-CN.md#living) · [🇯🇵 日本語](study.ja.md#living) · **🇰🇷 한국어** · [🇻🇳 Tiếng Việt](study.vi.md#living) · [🇹🇭 ไทย](study.th.md#living) · [🇮🇩 Bahasa Indonesia](study.id.md#living)
 
 <a id="hsk" name="hsk"></a>
 
@@ -310,7 +310,7 @@ A는 총 3,350위안입니다. B는 비용과 거리 조건을 충족하지만 �
 
 [목차로](#units) · [영어 상세판](hsk.md)
 
-[English](hsk.md) · [简体中文](study.zh-CN.md#hsk) · [日本語](study.ja.md#hsk) · **한국어** · [Tiếng Việt](study.vi.md#hsk) · [ไทย](study.th.md#hsk) · [Bahasa Indonesia](study.id.md#hsk)
+[🇬🇧 English](hsk.md) · [🇨🇳 简体中文](study.zh-CN.md#hsk) · [🇯🇵 日本語](study.ja.md#hsk) · **🇰🇷 한국어** · [🇻🇳 Tiếng Việt](study.vi.md#hsk) · [🇹🇭 ไทย](study.th.md#hsk) · [🇮🇩 Bahasa Indonesia](study.id.md#hsk)
 
 <a id="teaching" name="teaching"></a>
 
@@ -348,7 +348,7 @@ A는 총 3,350위안입니다. B는 비용과 거리 조건을 충족하지만 �
 
 [목차로](#units) · [영어 상세판](teaching.md)
 
-[English](teaching.md) · [简体中文](study.zh-CN.md#teaching) · [日本語](study.ja.md#teaching) · **한국어** · [Tiếng Việt](study.vi.md#teaching) · [ไทย](study.th.md#teaching) · [Bahasa Indonesia](study.id.md#teaching)
+[🇬🇧 English](teaching.md) · [🇨🇳 简体中文](study.zh-CN.md#teaching) · [🇯🇵 日本語](study.ja.md#teaching) · **🇰🇷 한국어** · [🇻🇳 Tiếng Việt](study.vi.md#teaching) · [🇹🇭 ไทย](study.th.md#teaching) · [🇮🇩 Bahasa Indonesia](study.id.md#teaching)
 
 <a id="writing" name="writing"></a>
 
@@ -372,4 +372,4 @@ A는 총 3,350위안입니다. B는 비용과 거리 조건을 충족하지만 �
 
 [목차로](#units) · [영어 상세판](writing.md)
 
-[English](writing.md) · [简体中文](study.zh-CN.md#writing) · [日本語](study.ja.md#writing) · **한국어** · [Tiếng Việt](study.vi.md#writing) · [ไทย](study.th.md#writing) · [Bahasa Indonesia](study.id.md#writing)
+[🇬🇧 English](writing.md) · [🇨🇳 简体中文](study.zh-CN.md#writing) · [🇯🇵 日本語](study.ja.md#writing) · **🇰🇷 한국어** · [🇻🇳 Tiếng Việt](study.vi.md#writing) · [🇹🇭 ไทย](study.th.md#writing) · [🇮🇩 Bahasa Indonesia](study.id.md#writing)

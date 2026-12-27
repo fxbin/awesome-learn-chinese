@@ -1,6 +1,6 @@
 # แบบฝึก 8 หัวข้อ · Awesome Learn Chinese
 
-[English](../README.md) · [简体中文](study.zh-CN.md) · [日本語](study.ja.md) · [한국어](study.ko.md) · [Tiếng Việt](study.vi.md) · **ไทย** · [Bahasa Indonesia](study.id.md)
+[🇬🇧 English](../README.md) · [🇨🇳 简体中文](study.zh-CN.md) · [🇯🇵 日本語](study.ja.md) · [🇰🇷 한국어](study.ko.md) · [🇻🇳 Tiếng Việt](study.vi.md) · **🇹🇭 ไทย** · [🇮🇩 Bahasa Indonesia](study.id.md)
 
 [หน้าหลัก](../README.th.md) · [คลังสื่อการเรียน](../RESOURCES.th.md) · [แหล่งที่มาและสิทธิ์ใช้งาน](../SOURCES.md)
 
@@ -65,7 +65,7 @@
 
 [กลับสู่สารบัญ](#units) · [ฉบับเต็มภาษาอังกฤษ](daily.md)
 
-[English](daily.md) · [简体中文](study.zh-CN.md#daily) · [日本語](study.ja.md#daily) · [한국어](study.ko.md#daily) · [Tiếng Việt](study.vi.md#daily) · **ไทย** · [Bahasa Indonesia](study.id.md#daily)
+[🇬🇧 English](daily.md) · [🇨🇳 简体中文](study.zh-CN.md#daily) · [🇯🇵 日本語](study.ja.md#daily) · [🇰🇷 한국어](study.ko.md#daily) · [🇻🇳 Tiếng Việt](study.vi.md#daily) · **🇹🇭 ไทย** · [🇮🇩 Bahasa Indonesia](study.id.md#daily)
 
 <a id="business" name="business"></a>
 
@@ -117,7 +117,7 @@
 
 [กลับสู่สารบัญ](#units) · [ฉบับเต็มภาษาอังกฤษ](business.md)
 
-[English](business.md) · [简体中文](study.zh-CN.md#business) · [日本語](study.ja.md#business) · [한국어](study.ko.md#business) · [Tiếng Việt](study.vi.md#business) · **ไทย** · [Bahasa Indonesia](study.id.md#business)
+[🇬🇧 English](business.md) · [🇨🇳 简体中文](study.zh-CN.md#business) · [🇯🇵 日本語](study.ja.md#business) · [🇰🇷 한국어](study.ko.md#business) · [🇻🇳 Tiếng Việt](study.vi.md#business) · **🇹🇭 ไทย** · [🇮🇩 Bahasa Indonesia](study.id.md#business)
 
 <a id="travel" name="travel"></a>
 
@@ -172,7 +172,7 @@
 
 [กลับสู่สารบัญ](#units) · [ฉบับเต็มภาษาอังกฤษ](travel.md)
 
-[English](travel.md) · [简体中文](study.zh-CN.md#travel) · [日本語](study.ja.md#travel) · [한국어](study.ko.md#travel) · [Tiếng Việt](study.vi.md#travel) · **ไทย** · [Bahasa Indonesia](study.id.md#travel)
+[🇬🇧 English](travel.md) · [🇨🇳 简体中文](study.zh-CN.md#travel) · [🇯🇵 日本語](study.ja.md#travel) · [🇰🇷 한국어](study.ko.md#travel) · [🇻🇳 Tiếng Việt](study.vi.md#travel) · **🇹🇭 ไทย** · [🇮🇩 Bahasa Indonesia](study.id.md#travel)
 
 <a id="sourcing" name="sourcing"></a>
 
@@ -217,7 +217,7 @@ A กำหนดขั้นต่ำสีละ 150 ใบ ส่วน B เ
 
 [กลับสู่สารบัญ](#units) · [ฉบับเต็มภาษาอังกฤษ](sourcing.md)
 
-[English](sourcing.md) · [简体中文](study.zh-CN.md#sourcing) · [日本語](study.ja.md#sourcing) · [한국어](study.ko.md#sourcing) · [Tiếng Việt](study.vi.md#sourcing) · **ไทย** · [Bahasa Indonesia](study.id.md#sourcing)
+[🇬🇧 English](sourcing.md) · [🇨🇳 简体中文](study.zh-CN.md#sourcing) · [🇯🇵 日本語](study.ja.md#sourcing) · [🇰🇷 한국어](study.ko.md#sourcing) · [🇻🇳 Tiếng Việt](study.vi.md#sourcing) · **🇹🇭 ไทย** · [🇮🇩 Bahasa Indonesia](study.id.md#sourcing)
 
 <a id="living" name="living"></a>
 
@@ -266,7 +266,7 @@ A รวม 3,350 หยวน B ตรงเงื่อนไขราคา�
 
 [กลับสู่สารบัญ](#units) · [ฉบับเต็มภาษาอังกฤษ](living.md)
 
-[English](living.md) · [简体中文](study.zh-CN.md#living) · [日本語](study.ja.md#living) · [한국어](study.ko.md#living) · [Tiếng Việt](study.vi.md#living) · **ไทย** · [Bahasa Indonesia](study.id.md#living)
+[🇬🇧 English](living.md) · [🇨🇳 简体中文](study.zh-CN.md#living) · [🇯🇵 日本語](study.ja.md#living) · [🇰🇷 한국어](study.ko.md#living) · [🇻🇳 Tiếng Việt](study.vi.md#living) · **🇹🇭 ไทย** · [🇮🇩 Bahasa Indonesia](study.id.md#living)
 
 <a id="hsk" name="hsk"></a>
 
@@ -310,7 +310,7 @@ A รวม 3,350 หยวน B ตรงเงื่อนไขราคา�
 
 [กลับสู่สารบัญ](#units) · [ฉบับเต็มภาษาอังกฤษ](hsk.md)
 
-[English](hsk.md) · [简体中文](study.zh-CN.md#hsk) · [日本語](study.ja.md#hsk) · [한국어](study.ko.md#hsk) · [Tiếng Việt](study.vi.md#hsk) · **ไทย** · [Bahasa Indonesia](study.id.md#hsk)
+[🇬🇧 English](hsk.md) · [🇨🇳 简体中文](study.zh-CN.md#hsk) · [🇯🇵 日本語](study.ja.md#hsk) · [🇰🇷 한국어](study.ko.md#hsk) · [🇻🇳 Tiếng Việt](study.vi.md#hsk) · **🇹🇭 ไทย** · [🇮🇩 Bahasa Indonesia](study.id.md#hsk)
 
 <a id="teaching" name="teaching"></a>
 
@@ -348,7 +348,7 @@ A รวม 3,350 หยวน B ตรงเงื่อนไขราคา�
 
 [กลับสู่สารบัญ](#units) · [ฉบับเต็มภาษาอังกฤษ](teaching.md)
 
-[English](teaching.md) · [简体中文](study.zh-CN.md#teaching) · [日本語](study.ja.md#teaching) · [한국어](study.ko.md#teaching) · [Tiếng Việt](study.vi.md#teaching) · **ไทย** · [Bahasa Indonesia](study.id.md#teaching)
+[🇬🇧 English](teaching.md) · [🇨🇳 简体中文](study.zh-CN.md#teaching) · [🇯🇵 日本語](study.ja.md#teaching) · [🇰🇷 한국어](study.ko.md#teaching) · [🇻🇳 Tiếng Việt](study.vi.md#teaching) · **🇹🇭 ไทย** · [🇮🇩 Bahasa Indonesia](study.id.md#teaching)
 
 <a id="writing" name="writing"></a>
 
@@ -372,4 +372,4 @@ A รวม 3,350 หยวน B ตรงเงื่อนไขราคา�
 
 [กลับสู่สารบัญ](#units) · [ฉบับเต็มภาษาอังกฤษ](writing.md)
 
-[English](writing.md) · [简体中文](study.zh-CN.md#writing) · [日本語](study.ja.md#writing) · [한국어](study.ko.md#writing) · [Tiếng Việt](study.vi.md#writing) · **ไทย** · [Bahasa Indonesia](study.id.md#writing)
+[🇬🇧 English](writing.md) · [🇨🇳 简体中文](study.zh-CN.md#writing) · [🇯🇵 日本語](study.ja.md#writing) · [🇰🇷 한국어](study.ko.md#writing) · [🇻🇳 Tiếng Việt](study.vi.md#writing) · **🇹🇭 ไทย** · [🇮🇩 Bahasa Indonesia](study.id.md#writing)

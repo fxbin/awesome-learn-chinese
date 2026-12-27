@@ -1,6 +1,6 @@
 # 8 chủ đề thực hành · Awesome Learn Chinese
 
-[English](../README.md) · [简体中文](study.zh-CN.md) · [日本語](study.ja.md) · [한국어](study.ko.md) · **Tiếng Việt** · [ไทย](study.th.md) · [Bahasa Indonesia](study.id.md)
+[🇬🇧 English](../README.md) · [🇨🇳 简体中文](study.zh-CN.md) · [🇯🇵 日本語](study.ja.md) · [🇰🇷 한국어](study.ko.md) · **🇻🇳 Tiếng Việt** · [🇹🇭 ไทย](study.th.md) · [🇮🇩 Bahasa Indonesia](study.id.md)
 
 [Trang chủ](../README.vi.md) · [Danh mục học liệu](../RESOURCES.vi.md) · [Nguồn và giấy phép](../SOURCES.md)
 
@@ -65,7 +65,7 @@ Nguồn câu tiếng Trung đầu tiên · [Tatoeba #400186 · sysko](https://ta
 
 [Về mục lục](#units) · [Bản đầy đủ tiếng Anh](daily.md)
 
-[English](daily.md) · [简体中文](study.zh-CN.md#daily) · [日本語](study.ja.md#daily) · [한국어](study.ko.md#daily) · **Tiếng Việt** · [ไทย](study.th.md#daily) · [Bahasa Indonesia](study.id.md#daily)
+[🇬🇧 English](daily.md) · [🇨🇳 简体中文](study.zh-CN.md#daily) · [🇯🇵 日本語](study.ja.md#daily) · [🇰🇷 한국어](study.ko.md#daily) · **🇻🇳 Tiếng Việt** · [🇹🇭 ไทย](study.th.md#daily) · [🇮🇩 Bahasa Indonesia](study.id.md#daily)
 
 <a id="business" name="business"></a>
 
@@ -117,7 +117,7 @@ Nguồn câu tiếng Trung đầu tiên · [Tatoeba #343891 · fucongcong](https
 
 [Về mục lục](#units) · [Bản đầy đủ tiếng Anh](business.md)
 
-[English](business.md) · [简体中文](study.zh-CN.md#business) · [日本語](study.ja.md#business) · [한국어](study.ko.md#business) · **Tiếng Việt** · [ไทย](study.th.md#business) · [Bahasa Indonesia](study.id.md#business)
+[🇬🇧 English](business.md) · [🇨🇳 简体中文](study.zh-CN.md#business) · [🇯🇵 日本語](study.ja.md#business) · [🇰🇷 한국어](study.ko.md#business) · **🇻🇳 Tiếng Việt** · [🇹🇭 ไทย](study.th.md#business) · [🇮🇩 Bahasa Indonesia](study.id.md#business)
 
 <a id="travel" name="travel"></a>
 
@@ -172,7 +172,7 @@ Chuyến đi Nam Kinh Nam đã ngừng soát vé lúc 14:30. 几点 hỏi mấy 
 
 [Về mục lục](#units) · [Bản đầy đủ tiếng Anh](travel.md)
 
-[English](travel.md) · [简体中文](study.zh-CN.md#travel) · [日本語](study.ja.md#travel) · [한국어](study.ko.md#travel) · **Tiếng Việt** · [ไทย](study.th.md#travel) · [Bahasa Indonesia](study.id.md#travel)
+[🇬🇧 English](travel.md) · [🇨🇳 简体中文](study.zh-CN.md#travel) · [🇯🇵 日本語](study.ja.md#travel) · [🇰🇷 한국어](study.ko.md#travel) · **🇻🇳 Tiếng Việt** · [🇹🇭 ไทย](study.th.md#travel) · [🇮🇩 Bahasa Indonesia](study.id.md#travel)
 
 <a id="sourcing" name="sourcing"></a>
 
@@ -217,7 +217,7 @@ A đòi tối thiểu 150 chiếc mỗi màu. B còn dư 20 tệ nên giao gấp
 
 [Về mục lục](#units) · [Bản đầy đủ tiếng Anh](sourcing.md)
 
-[English](sourcing.md) · [简体中文](study.zh-CN.md#sourcing) · [日本語](study.ja.md#sourcing) · [한국어](study.ko.md#sourcing) · **Tiếng Việt** · [ไทย](study.th.md#sourcing) · [Bahasa Indonesia](study.id.md#sourcing)
+[🇬🇧 English](sourcing.md) · [🇨🇳 简体中文](study.zh-CN.md#sourcing) · [🇯🇵 日本語](study.ja.md#sourcing) · [🇰🇷 한국어](study.ko.md#sourcing) · **🇻🇳 Tiếng Việt** · [🇹🇭 ไทย](study.th.md#sourcing) · [🇮🇩 Bahasa Indonesia](study.id.md#sourcing)
 
 <a id="living" name="living"></a>
 
@@ -266,7 +266,7 @@ A hết 3.350 tệ. B đạt yêu cầu về chi phí và khoảng cách, nhưng
 
 [Về mục lục](#units) · [Bản đầy đủ tiếng Anh](living.md)
 
-[English](living.md) · [简体中文](study.zh-CN.md#living) · [日本語](study.ja.md#living) · [한국어](study.ko.md#living) · **Tiếng Việt** · [ไทย](study.th.md#living) · [Bahasa Indonesia](study.id.md#living)
+[🇬🇧 English](living.md) · [🇨🇳 简体中文](study.zh-CN.md#living) · [🇯🇵 日本語](study.ja.md#living) · [🇰🇷 한국어](study.ko.md#living) · **🇻🇳 Tiếng Việt** · [🇹🇭 ไทย](study.th.md#living) · [🇮🇩 Bahasa Indonesia](study.id.md#living)
 
 <a id="hsk" name="hsk"></a>
 
@@ -310,7 +310,7 @@ Từ cấp 4 cũ sang cấp 4 mới có 1.095 trong 1.978 dạng từ trùng nha
 
 [Về mục lục](#units) · [Bản đầy đủ tiếng Anh](hsk.md)
 
-[English](hsk.md) · [简体中文](study.zh-CN.md#hsk) · [日本語](study.ja.md#hsk) · [한국어](study.ko.md#hsk) · **Tiếng Việt** · [ไทย](study.th.md#hsk) · [Bahasa Indonesia](study.id.md#hsk)
+[🇬🇧 English](hsk.md) · [🇨🇳 简体中文](study.zh-CN.md#hsk) · [🇯🇵 日本語](study.ja.md#hsk) · [🇰🇷 한국어](study.ko.md#hsk) · **🇻🇳 Tiếng Việt** · [🇹🇭 ไทย](study.th.md#hsk) · [🇮🇩 Bahasa Indonesia](study.id.md#hsk)
 
 <a id="teaching" name="teaching"></a>
 
@@ -348,7 +348,7 @@ Mỗi tiêu chí 1 điểm. Hỏi thông tin còn thiếu, kiểm tra điều ki
 
 [Về mục lục](#units) · [Bản đầy đủ tiếng Anh](teaching.md)
 
-[English](teaching.md) · [简体中文](study.zh-CN.md#teaching) · [日本語](study.ja.md#teaching) · [한국어](study.ko.md#teaching) · **Tiếng Việt** · [ไทย](study.th.md#teaching) · [Bahasa Indonesia](study.id.md#teaching)
+[🇬🇧 English](teaching.md) · [🇨🇳 简体中文](study.zh-CN.md#teaching) · [🇯🇵 日本語](study.ja.md#teaching) · [🇰🇷 한국어](study.ko.md#teaching) · **🇻🇳 Tiếng Việt** · [🇹🇭 ไทย](study.th.md#teaching) · [🇮🇩 Bahasa Indonesia](study.id.md#teaching)
 
 <a id="writing" name="writing"></a>
 
@@ -372,4 +372,4 @@ Tệp nhận mặt chữ cấp 2 có 123 chữ. Lọc cấp viết 2 trong bản
 
 [Về mục lục](#units) · [Bản đầy đủ tiếng Anh](writing.md)
 
-[English](writing.md) · [简体中文](study.zh-CN.md#writing) · [日本語](study.ja.md#writing) · [한국어](study.ko.md#writing) · **Tiếng Việt** · [ไทย](study.th.md#writing) · [Bahasa Indonesia](study.id.md#writing)
+[🇬🇧 English](writing.md) · [🇨🇳 简体中文](study.zh-CN.md#writing) · [🇯🇵 日本語](study.ja.md#writing) · [🇰🇷 한국어](study.ko.md#writing) · **🇻🇳 Tiếng Việt** · [🇹🇭 ไทย](study.th.md#writing) · [🇮🇩 Bahasa Indonesia](study.id.md#writing)

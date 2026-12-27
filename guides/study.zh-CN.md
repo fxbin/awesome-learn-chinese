@@ -1,6 +1,6 @@
 # 八个主题练习 · Awesome Learn Chinese
 
-[English](../README.md) · **简体中文** · [日本語](study.ja.md) · [한국어](study.ko.md) · [Tiếng Việt](study.vi.md) · [ไทย](study.th.md) · [Bahasa Indonesia](study.id.md)
+[🇬🇧 English](../README.md) · **🇨🇳 简体中文** · [🇯🇵 日本語](study.ja.md) · [🇰🇷 한국어](study.ko.md) · [🇻🇳 Tiếng Việt](study.vi.md) · [🇹🇭 ไทย](study.th.md) · [🇮🇩 Bahasa Indonesia](study.id.md)
 
 [首页](../README.zh-CN.md) · [资源目录](../RESOURCES.zh-CN.md) · [来源与授权](../SOURCES.md)
 
@@ -65,7 +65,7 @@
 
 [返回目录](#units) · [英文完整版](daily.md)
 
-[English](daily.md) · **简体中文** · [日本語](study.ja.md#daily) · [한국어](study.ko.md#daily) · [Tiếng Việt](study.vi.md#daily) · [ไทย](study.th.md#daily) · [Bahasa Indonesia](study.id.md#daily)
+[🇬🇧 English](daily.md) · **🇨🇳 简体中文** · [🇯🇵 日本語](study.ja.md#daily) · [🇰🇷 한국어](study.ko.md#daily) · [🇻🇳 Tiếng Việt](study.vi.md#daily) · [🇹🇭 ไทย](study.th.md#daily) · [🇮🇩 Bahasa Indonesia](study.id.md#daily)
 
 <a id="business" name="business"></a>
 
@@ -117,7 +117,7 @@
 
 [返回目录](#units) · [英文完整版](business.md)
 
-[English](business.md) · **简体中文** · [日本語](study.ja.md#business) · [한국어](study.ko.md#business) · [Tiếng Việt](study.vi.md#business) · [ไทย](study.th.md#business) · [Bahasa Indonesia](study.id.md#business)
+[🇬🇧 English](business.md) · **🇨🇳 简体中文** · [🇯🇵 日本語](study.ja.md#business) · [🇰🇷 한국어](study.ko.md#business) · [🇻🇳 Tiếng Việt](study.vi.md#business) · [🇹🇭 ไทย](study.th.md#business) · [🇮🇩 Bahasa Indonesia](study.id.md#business)
 
 <a id="travel" name="travel"></a>
 
@@ -172,7 +172,7 @@
 
 [返回目录](#units) · [英文完整版](travel.md)
 
-[English](travel.md) · **简体中文** · [日本語](study.ja.md#travel) · [한국어](study.ko.md#travel) · [Tiếng Việt](study.vi.md#travel) · [ไทย](study.th.md#travel) · [Bahasa Indonesia](study.id.md#travel)
+[🇬🇧 English](travel.md) · **🇨🇳 简体中文** · [🇯🇵 日本語](study.ja.md#travel) · [🇰🇷 한국어](study.ko.md#travel) · [🇻🇳 Tiếng Việt](study.vi.md#travel) · [🇹🇭 ไทย](study.th.md#travel) · [🇮🇩 Bahasa Indonesia](study.id.md#travel)
 
 <a id="sourcing" name="sourcing"></a>
 
@@ -217,7 +217,7 @@ A 每色至少 150 个。B 只剩 20 元余量，加急后超出 30 元。抽查
 
 [返回目录](#units) · [英文完整版](sourcing.md)
 
-[English](sourcing.md) · **简体中文** · [日本語](study.ja.md#sourcing) · [한국어](study.ko.md#sourcing) · [Tiếng Việt](study.vi.md#sourcing) · [ไทย](study.th.md#sourcing) · [Bahasa Indonesia](study.id.md#sourcing)
+[🇬🇧 English](sourcing.md) · **🇨🇳 简体中文** · [🇯🇵 日本語](study.ja.md#sourcing) · [🇰🇷 한국어](study.ko.md#sourcing) · [🇻🇳 Tiếng Việt](study.vi.md#sourcing) · [🇹🇭 ไทย](study.th.md#sourcing) · [🇮🇩 Bahasa Indonesia](study.id.md#sourcing)
 
 <a id="living" name="living"></a>
 
@@ -266,7 +266,7 @@ A 合计 3,350 元。B 符合金额和距离要求，还要核实噪声。
 
 [返回目录](#units) · [英文完整版](living.md)
 
-[English](living.md) · **简体中文** · [日本語](study.ja.md#living) · [한국어](study.ko.md#living) · [Tiếng Việt](study.vi.md#living) · [ไทย](study.th.md#living) · [Bahasa Indonesia](study.id.md#living)
+[🇬🇧 English](living.md) · **🇨🇳 简体中文** · [🇯🇵 日本語](study.ja.md#living) · [🇰🇷 한국어](study.ko.md#living) · [🇻🇳 Tiếng Việt](study.vi.md#living) · [🇹🇭 ไทย](study.th.md#living) · [🇮🇩 Bahasa Indonesia](study.id.md#living)
 
 <a id="hsk" name="hsk"></a>
 
@@ -310,7 +310,7 @@ A 合计 3,350 元。B 符合金额和距离要求，还要核实噪声。
 
 [返回目录](#units) · [英文完整版](hsk.md)
 
-[English](hsk.md) · **简体中文** · [日本語](study.ja.md#hsk) · [한국어](study.ko.md#hsk) · [Tiếng Việt](study.vi.md#hsk) · [ไทย](study.th.md#hsk) · [Bahasa Indonesia](study.id.md#hsk)
+[🇬🇧 English](hsk.md) · **🇨🇳 简体中文** · [🇯🇵 日本語](study.ja.md#hsk) · [🇰🇷 한국어](study.ko.md#hsk) · [🇻🇳 Tiếng Việt](study.vi.md#hsk) · [🇹🇭 ไทย](study.th.md#hsk) · [🇮🇩 Bahasa Indonesia](study.id.md#hsk)
 
 <a id="teaching" name="teaching"></a>
 
@@ -348,7 +348,7 @@ A 合计 3,350 元。B 符合金额和距离要求，还要核实噪声。
 
 [返回目录](#units) · [英文完整版](teaching.md)
 
-[English](teaching.md) · **简体中文** · [日本語](study.ja.md#teaching) · [한국어](study.ko.md#teaching) · [Tiếng Việt](study.vi.md#teaching) · [ไทย](study.th.md#teaching) · [Bahasa Indonesia](study.id.md#teaching)
+[🇬🇧 English](teaching.md) · **🇨🇳 简体中文** · [🇯🇵 日本語](study.ja.md#teaching) · [🇰🇷 한국어](study.ko.md#teaching) · [🇻🇳 Tiếng Việt](study.vi.md#teaching) · [🇹🇭 ไทย](study.th.md#teaching) · [🇮🇩 Bahasa Indonesia](study.id.md#teaching)
 
 <a id="writing" name="writing"></a>
 
@@ -372,4 +372,4 @@ A 合计 3,350 元。B 符合金额和距离要求，还要核实噪声。
 
 [返回目录](#units) · [英文完整版](writing.md)
 
-[English](writing.md) · **简体中文** · [日本語](study.ja.md#writing) · [한국어](study.ko.md#writing) · [Tiếng Việt](study.vi.md#writing) · [ไทย](study.th.md#writing) · [Bahasa Indonesia](study.id.md#writing)
+[🇬🇧 English](writing.md) · **🇨🇳 简体中文** · [🇯🇵 日本語](study.ja.md#writing) · [🇰🇷 한국어](study.ko.md#writing) · [🇻🇳 Tiếng Việt](study.vi.md#writing) · [🇹🇭 ไทย](study.th.md#writing) · [🇮🇩 Bahasa Indonesia](study.id.md#writing)

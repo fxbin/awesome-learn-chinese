@@ -1,6 +1,6 @@
 # Danh mục học liệu · Awesome Learn Chinese
 
-[English](RESOURCES.md) · [简体中文](RESOURCES.zh-CN.md) · [日本語](RESOURCES.ja.md) · [한국어](RESOURCES.ko.md) · **Tiếng Việt** · [ไทย](RESOURCES.th.md) · [Bahasa Indonesia](RESOURCES.id.md)
+[🇬🇧 English](RESOURCES.md) · [🇨🇳 简体中文](RESOURCES.zh-CN.md) · [🇯🇵 日本語](RESOURCES.ja.md) · [🇰🇷 한국어](RESOURCES.ko.md) · **🇻🇳 Tiếng Việt** · [🇹🇭 ไทย](RESOURCES.th.md) · [🇮🇩 Bahasa Indonesia](RESOURCES.id.md)
 
 [Trang chủ](README.vi.md) · [8 chủ đề thực hành](guides/study.vi.md) · [Nguồn và giấy phép](SOURCES.md)
 

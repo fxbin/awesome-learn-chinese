@@ -1,6 +1,6 @@
 # Living in China · A first week in a new flat
 
-**English** · [简体中文](study.zh-CN.md#living) · [日本語](study.ja.md#living) · [한국어](study.ko.md#living) · [Tiếng Việt](study.vi.md#living) · [ไทย](study.th.md#living) · [Bahasa Indonesia](study.id.md#living)
+**🇬🇧 English** · [🇨🇳 简体中文](study.zh-CN.md#living) · [🇯🇵 日本語](study.ja.md#living) · [🇰🇷 한국어](study.ko.md#living) · [🇻🇳 Tiếng Việt](study.vi.md#living) · [🇹🇭 ไทย](study.th.md#living) · [🇮🇩 Bahasa Indonesia](study.id.md#living)
 
 [Home](../README.md) · [中文导航](../README.zh-CN.md) · [Everyday basics](daily.md) · Beginner to intermediate · 15 minutes
 

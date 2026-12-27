@@ -1,6 +1,6 @@
 # Business Chinese · From a quote to a replacement
 
-**English** · [简体中文](study.zh-CN.md#sourcing) · [日本語](study.ja.md#sourcing) · [한국어](study.ko.md#sourcing) · [Tiếng Việt](study.vi.md#sourcing) · [ไทย](study.th.md#sourcing) · [Bahasa Indonesia](study.id.md#sourcing)
+**🇬🇧 English** · [🇨🇳 简体中文](study.zh-CN.md#sourcing) · [🇯🇵 日本語](study.ja.md#sourcing) · [🇰🇷 한국어](study.ko.md#sourcing) · [🇻🇳 Tiếng Việt](study.vi.md#sourcing) · [🇹🇭 ไทย](study.th.md#sourcing) · [🇮🇩 Bahasa Indonesia](study.id.md#sourcing)
 
 [Home](../README.md) · [中文导航](../README.zh-CN.md) · [First supplier call](business.md) · Intermediate · 20 minutes
 

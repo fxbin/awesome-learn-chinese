@@ -1,6 +1,6 @@
 # Mandarin teaching resources · 中文教师资源
 
-**English** · [简体中文](study.zh-CN.md#teaching) · [日本語](study.ja.md#teaching) · [한국어](study.ko.md#teaching) · [Tiếng Việt](study.vi.md#teaching) · [ไทย](study.th.md#teaching) · [Bahasa Indonesia](study.id.md#teaching)
+**🇬🇧 English** · [🇨🇳 简体中文](study.zh-CN.md#teaching) · [🇯🇵 日本語](study.ja.md#teaching) · [🇰🇷 한국어](study.ko.md#teaching) · [🇻🇳 Tiếng Việt](study.vi.md#teaching) · [🇹🇭 ไทย](study.th.md#teaching) · [🇮🇩 Bahasa Indonesia](study.id.md#teaching)
 
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · Two pair activities · No login, slides or devices needed
 

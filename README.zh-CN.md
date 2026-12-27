@@ -1,6 +1,6 @@
 # 学中文 · 实用中文学习资源
 
-[English](README.md) · **简体中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md)
+[🇬🇧 English](README.md) · **🇨🇳 简体中文** · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇻🇳 Tiếng Việt](README.vi.md) · [🇹🇭 ไทย](README.th.md) · [🇮🇩 Bahasa Indonesia](README.id.md)
 
 [八个主题练习](guides/study.zh-CN.md) · [资源目录](RESOURCES.zh-CN.md) · [来源与授权](SOURCES.md)
 

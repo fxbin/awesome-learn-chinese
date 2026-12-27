@@ -1,6 +1,6 @@
 # Awesome Learn Chinese · Tiếng Trung giao tiếp, thương mại và du lịch
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Tiếng Việt** · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md)
+[🇬🇧 English](README.md) · [🇨🇳 简体中文](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · **🇻🇳 Tiếng Việt** · [🇹🇭 ไทย](README.th.md) · [🇮🇩 Bahasa Indonesia](README.id.md)
 
 [8 chủ đề thực hành](guides/study.vi.md) · [Danh mục học liệu](RESOURCES.vi.md) · [Nguồn và giấy phép](SOURCES.md)
 

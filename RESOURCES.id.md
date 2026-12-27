@@ -1,6 +1,6 @@
 # Direktori sumber belajar · Awesome Learn Chinese
 
-[English](RESOURCES.md) · [简体中文](RESOURCES.zh-CN.md) · [日本語](RESOURCES.ja.md) · [한국어](RESOURCES.ko.md) · [Tiếng Việt](RESOURCES.vi.md) · [ไทย](RESOURCES.th.md) · **Bahasa Indonesia**
+[🇬🇧 English](RESOURCES.md) · [🇨🇳 简体中文](RESOURCES.zh-CN.md) · [🇯🇵 日本語](RESOURCES.ja.md) · [🇰🇷 한국어](RESOURCES.ko.md) · [🇻🇳 Tiếng Việt](RESOURCES.vi.md) · [🇹🇭 ไทย](RESOURCES.th.md) · **🇮🇩 Bahasa Indonesia**
 
 [Beranda](README.id.md) · [8 topik latihan](guides/study.id.md) · [Sumber dan lisensi](SOURCES.md)
 

@@ -1,6 +1,6 @@
 # Which 125 characters should I practice writing for HSK 2?
 
-**English** · [简体中文](study.zh-CN.md#writing) · [日本語](study.ja.md#writing) · [한국어](study.ko.md#writing) · [Tiếng Việt](study.vi.md#writing) · [ไทย](study.th.md#writing) · [Bahasa Indonesia](study.id.md#writing)
+**🇬🇧 English** · [🇨🇳 简体中文](study.zh-CN.md#writing) · [🇯🇵 日本語](study.ja.md#writing) · [🇰🇷 한국어](study.ko.md#writing) · [🇻🇳 Tiếng Việt](study.vi.md#writing) · [🇹🇭 ไทย](study.th.md#writing) · [🇮🇩 Bahasa Indonesia](study.id.md#writing)
 
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · [Downloads and fields](../DATA.md)
 

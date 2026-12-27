@@ -1,6 +1,6 @@
 # Mandarin resources by task
 
-**English** · [简体中文](RESOURCES.zh-CN.md) · [日本語](RESOURCES.ja.md) · [한국어](RESOURCES.ko.md) · [Tiếng Việt](RESOURCES.vi.md) · [ไทย](RESOURCES.th.md) · [Bahasa Indonesia](RESOURCES.id.md)
+**🇬🇧 English** · [🇨🇳 简体中文](RESOURCES.zh-CN.md) · [🇯🇵 日本語](RESOURCES.ja.md) · [🇰🇷 한국어](RESOURCES.ko.md) · [🇻🇳 Tiếng Việt](RESOURCES.vi.md) · [🇹🇭 ไทย](RESOURCES.th.md) · [🇮🇩 Bahasa Indonesia](RESOURCES.id.md)
 
 **中文学习资源目录** · [Learn Chinese](README.md) · [Suggest a correction](CONTRIBUTING.md) · [Sources](SOURCES.md)
 

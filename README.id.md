@@ -1,6 +1,6 @@
 # Awesome Learn Chinese · Bahasa Mandarin untuk keseharian, bisnis, dan perjalanan
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · **Bahasa Indonesia**
+[🇬🇧 English](README.md) · [🇨🇳 简体中文](README.zh-CN.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇻🇳 Tiếng Việt](README.vi.md) · [🇹🇭 ไทย](README.th.md) · **🇮🇩 Bahasa Indonesia**
 
 [8 topik latihan](guides/study.id.md) · [Direktori sumber belajar](RESOURCES.id.md) · [Sumber dan lisensi](SOURCES.md)
 

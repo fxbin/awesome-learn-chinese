@@ -1,6 +1,6 @@
 # 8つのテーマで練習 · Awesome Learn Chinese
 
-[English](../README.md) · [简体中文](study.zh-CN.md) · **日本語** · [한국어](study.ko.md) · [Tiếng Việt](study.vi.md) · [ไทย](study.th.md) · [Bahasa Indonesia](study.id.md)
+[🇬🇧 English](../README.md) · [🇨🇳 简体中文](study.zh-CN.md) · **🇯🇵 日本語** · [🇰🇷 한국어](study.ko.md) · [🇻🇳 Tiếng Việt](study.vi.md) · [🇹🇭 ไทย](study.th.md) · [🇮🇩 Bahasa Indonesia](study.id.md)
 
 [ホーム](../README.ja.md) · [学習リソース一覧](../RESOURCES.ja.md) · [出典とライセンス](../SOURCES.md)
 
@@ -65,7 +65,7 @@
 
 [目次に戻る](#units) · [英語の詳細版](daily.md)
 
-[English](daily.md) · [简体中文](study.zh-CN.md#daily) · **日本語** · [한국어](study.ko.md#daily) · [Tiếng Việt](study.vi.md#daily) · [ไทย](study.th.md#daily) · [Bahasa Indonesia](study.id.md#daily)
+[🇬🇧 English](daily.md) · [🇨🇳 简体中文](study.zh-CN.md#daily) · **🇯🇵 日本語** · [🇰🇷 한국어](study.ko.md#daily) · [🇻🇳 Tiếng Việt](study.vi.md#daily) · [🇹🇭 ไทย](study.th.md#daily) · [🇮🇩 Bahasa Indonesia](study.id.md#daily)
 
 <a id="business" name="business"></a>
 
@@ -117,7 +117,7 @@
 
 [目次に戻る](#units) · [英語の詳細版](business.md)
 
-[English](business.md) · [简体中文](study.zh-CN.md#business) · **日本語** · [한국어](study.ko.md#business) · [Tiếng Việt](study.vi.md#business) · [ไทย](study.th.md#business) · [Bahasa Indonesia](study.id.md#business)
+[🇬🇧 English](business.md) · [🇨🇳 简体中文](study.zh-CN.md#business) · **🇯🇵 日本語** · [🇰🇷 한국어](study.ko.md#business) · [🇻🇳 Tiếng Việt](study.vi.md#business) · [🇹🇭 ไทย](study.th.md#business) · [🇮🇩 Bahasa Indonesia](study.id.md#business)
 
 <a id="travel" name="travel"></a>
 
@@ -172,7 +172,7 @@
 
 [目次に戻る](#units) · [英語の詳細版](travel.md)
 
-[English](travel.md) · [简体中文](study.zh-CN.md#travel) · **日本語** · [한국어](study.ko.md#travel) · [Tiếng Việt](study.vi.md#travel) · [ไทย](study.th.md#travel) · [Bahasa Indonesia](study.id.md#travel)
+[🇬🇧 English](travel.md) · [🇨🇳 简体中文](study.zh-CN.md#travel) · **🇯🇵 日本語** · [🇰🇷 한국어](study.ko.md#travel) · [🇻🇳 Tiếng Việt](study.vi.md#travel) · [🇹🇭 ไทย](study.th.md#travel) · [🇮🇩 Bahasa Indonesia](study.id.md#travel)
 
 <a id="sourcing" name="sourcing"></a>
 
@@ -217,7 +217,7 @@ Aは各色150枚以上。Bの残額は20元なので、特急料金を足すと3
 
 [目次に戻る](#units) · [英語の詳細版](sourcing.md)
 
-[English](sourcing.md) · [简体中文](study.zh-CN.md#sourcing) · **日本語** · [한국어](study.ko.md#sourcing) · [Tiếng Việt](study.vi.md#sourcing) · [ไทย](study.th.md#sourcing) · [Bahasa Indonesia](study.id.md#sourcing)
+[🇬🇧 English](sourcing.md) · [🇨🇳 简体中文](study.zh-CN.md#sourcing) · **🇯🇵 日本語** · [🇰🇷 한국어](study.ko.md#sourcing) · [🇻🇳 Tiếng Việt](study.vi.md#sourcing) · [🇹🇭 ไทย](study.th.md#sourcing) · [🇮🇩 Bahasa Indonesia](study.id.md#sourcing)
 
 <a id="living" name="living"></a>
 
@@ -266,7 +266,7 @@ Aは合計3,350元。Bは家賃と距離の条件を満たします。騒音は�
 
 [目次に戻る](#units) · [英語の詳細版](living.md)
 
-[English](living.md) · [简体中文](study.zh-CN.md#living) · **日本語** · [한국어](study.ko.md#living) · [Tiếng Việt](study.vi.md#living) · [ไทย](study.th.md#living) · [Bahasa Indonesia](study.id.md#living)
+[🇬🇧 English](living.md) · [🇨🇳 简体中文](study.zh-CN.md#living) · **🇯🇵 日本語** · [🇰🇷 한국어](study.ko.md#living) · [🇻🇳 Tiếng Việt](study.vi.md#living) · [🇹🇭 ไทย](study.th.md#living) · [🇮🇩 Bahasa Indonesia](study.id.md#living)
 
 <a id="hsk" name="hsk"></a>
 
@@ -310,7 +310,7 @@ Aは合計3,350元。Bは家賃と距離の条件を満たします。騒音は�
 
 [目次に戻る](#units) · [英語の詳細版](hsk.md)
 
-[English](hsk.md) · [简体中文](study.zh-CN.md#hsk) · **日本語** · [한국어](study.ko.md#hsk) · [Tiếng Việt](study.vi.md#hsk) · [ไทย](study.th.md#hsk) · [Bahasa Indonesia](study.id.md#hsk)
+[🇬🇧 English](hsk.md) · [🇨🇳 简体中文](study.zh-CN.md#hsk) · **🇯🇵 日本語** · [🇰🇷 한국어](study.ko.md#hsk) · [🇻🇳 Tiếng Việt](study.vi.md#hsk) · [🇹🇭 ไทย](study.th.md#hsk) · [🇮🇩 Bahasa Indonesia](study.id.md#hsk)
 
 <a id="teaching" name="teaching"></a>
 
@@ -348,7 +348,7 @@ Aは合計3,350元。Bは家賃と距離の条件を満たします。騒音は�
 
 [目次に戻る](#units) · [英語の詳細版](teaching.md)
 
-[English](teaching.md) · [简体中文](study.zh-CN.md#teaching) · **日本語** · [한국어](study.ko.md#teaching) · [Tiếng Việt](study.vi.md#teaching) · [ไทย](study.th.md#teaching) · [Bahasa Indonesia](study.id.md#teaching)
+[🇬🇧 English](teaching.md) · [🇨🇳 简体中文](study.zh-CN.md#teaching) · **🇯🇵 日本語** · [🇰🇷 한국어](study.ko.md#teaching) · [🇻🇳 Tiếng Việt](study.vi.md#teaching) · [🇹🇭 ไทย](study.th.md#teaching) · [🇮🇩 Bahasa Indonesia](study.id.md#teaching)
 
 <a id="writing" name="writing"></a>
 
@@ -372,4 +372,4 @@ Aは合計3,350元。Bは家賃と距離の条件を満たします。騒音は�
 
 [目次に戻る](#units) · [英語の詳細版](writing.md)
 
-[English](writing.md) · [简体中文](study.zh-CN.md#writing) · **日本語** · [한국어](study.ko.md#writing) · [Tiếng Việt](study.vi.md#writing) · [ไทย](study.th.md#writing) · [Bahasa Indonesia](study.id.md#writing)
+[🇬🇧 English](writing.md) · [🇨🇳 简体中文](study.zh-CN.md#writing) · **🇯🇵 日本語** · [🇰🇷 한국어](study.ko.md#writing) · [🇻🇳 Tiếng Việt](study.vi.md#writing) · [🇹🇭 ไทย](study.th.md#writing) · [🇮🇩 Bahasa Indonesia](study.id.md#writing)

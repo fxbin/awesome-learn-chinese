@@ -2,6 +2,20 @@
 
 [English](README.md) · [词表与数据说明](DATA.md) · [来源与授权](SOURCES.md) · [参与共建](CONTRIBUTING.md)
 
+## 先在 HanziDock 练一遍
+
+| 任务 | 站内练习 | 仓库里的延伸任务 |
+|---|---|---|
+| 外贸采购 | [核对起订量](https://hanzidock.com/zh/business-chinese?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh#business-sourcing) · [工作群报进度](https://hanzidock.com/zh/business-chinese?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh#business-work) | [比价、写邮件、验货与换货](guides/sourcing.md) |
+| 求职面试 | [面试对话](https://hanzidock.com/zh/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh#talk-6) · [商务阅读题](https://hanzidock.com/zh/business-chinese?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh#business-bct) | [面试与职场资料](RESOURCES.md#work-and-trade) |
+| 在华生活 | [预约看房](https://hanzidock.com/zh/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh#talk-5) · [购物对话](https://hanzidock.com/zh/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh#talk-2) | [算房租、接外卖电话、处理错货](guides/living.md) |
+| 日常沟通 | [点饮品](https://hanzidock.com/zh/learn/order-a-drink?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh#conversation) · [约时间](https://hanzidock.com/zh/learn/make-a-plan?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh#conversation) | [日常练习](guides/daily.md) |
+| 旅行 | [问路](https://hanzidock.com/zh/learn/ask-for-directions?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh#conversation) · [住店换房试读](https://hanzidock.com/zh/books/travel-in-china?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh#travel-south-sample) | [读发车信息](guides/travel.md) |
+| HSK | [新旧词表对照](https://hanzidock.com/zh/hsk/diff?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh) · [分级自测](https://hanzidock.com/zh/hsk/practice-test?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh) | [复习范围与六道题](guides/hsk.md) |
+| 教师与家庭 | [查词出题](https://hanzidock.com/zh/tools/hsk-lesson-prep?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh) · [制作宾果卡](https://hanzidock.com/zh/tools/chinese-bingo?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh) | [两套角色卡](guides/teaching.md) |
+
+商务和旅行书籍提供公开试读，完整书籍需购买。情景对话可用预设问题练习，选用 AI 反馈另有条件。
+
 **[按任务找资源 · 13 个主题，137 个入口](RESOURCES.md)**。每项都有中文任务词、适用人群、访问提示和一条英文练习建议。
 
 | 想练什么 | 直接进入 |
@@ -42,8 +56,9 @@
 
 ## 搭配使用
 
-- [Yoyo Chinese 拼音表](https://yoyochinese.com/chinese-learning-tools/Mandarin-Chinese-pronunciation-lesson/pinyin-chart-table) 可以用来对照声母和韵母。
-- [中文考试服务网](https://www.chinesetest.cn/syllabus) 提供大纲信息，适合核对考试版本。
-- [Hanzi Writer](https://hanziwriter.org/demo.html) 可以演示单字笔顺。选一个易错字，看完后合上示范再写一遍。
+- [拼音表](https://hanzidock.com/zh/tools/pinyin-chart?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh) 和 [变调检查](https://hanzidock.com/zh/tools/tone-sandhi?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh) 可以对照字典读音和连读变化。
+- [分级阅读](https://hanzidock.com/zh/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh#read-1) 和 [逐句精听](https://hanzidock.com/zh/practice/listen?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh) 适合先听后读，再复述一句。
+- [亲子接话指南](https://hanzidock.com/zh/guides/child-understands-mandarin-replies-in-english?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh) 和 [家庭称呼](https://hanzidock.com/zh/topics/family?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh) 可以搭配使用。
+- [字帖生成器](https://hanzidock.com/zh/worksheets?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_zh) 可以用来制作听写纸。考试版本以[中文考试服务网](https://www.chinesetest.cn/syllabus)为准。
 
 本库由 [HanziDock](https://hanzidock.com) 维护。练习可以直接在仓库内完成。各专题末尾另附可选的外部工具与课程。

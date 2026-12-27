@@ -2,6 +2,8 @@
 
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · [Downloads and fields](../DATA.md)
 
+[Vocabulary by level](https://hanzidock.com/hsk/vocabulary?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=hsk) · [Short practice test](https://hanzidock.com/hsk/practice-test?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=hsk) · [Retelling practice](https://hanzidock.com/guides/hsk-3-speaking-hskk-and-retelling-tips?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=hsk)
+
 If you finished **old HSK 4** and plan to take **new HSK 4**, start by screening **883 written forms**. Of these, 142 used to appear at higher levels and 741 have no standalone match anywhere in old HSK 1–6. You may already know many of them from everyday Chinese.
 
 *An independent guide by the HanziDock team. We maintain the word lists and the optional practice tool below.*
@@ -74,9 +76,9 @@ Dataset `2025-syllabus-14c1d837177aca35`. To verify a cell, look up `crossMatrix
 
 ## Choose a different kind of practice
 
-[Compare exam resources](../RESOURCES.md#tests-and-study-plans) for speaking practice, youth tests and reading checks.
+- [Beginner roadmap](https://hanzidock.com/hsk/guides/hsk-3-beginner-roadmap-1-to-3?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=hsk) · Plan a first week of study.
+- [Graded reading](https://hanzidock.com/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=hsk#read-4) · Read a short passage, then tap unfamiliar words.
+- [HSK 2 writing](writing.md) · Compare recognition and writing levels.
+- [Chinese Test Service](https://www.chinesetest.cn/HSK) · Check the official test description for your target level.
 
-- [Chinese Test Service](https://www.chinesetest.cn/HSK) · Check the test description and format for your target level.
-- [Mandarin Bean](https://mandarinbean.com/) · Find a graded story and circle three forms from your review list.
-- [HanziDock practice test](https://hanzidock.com/hsk/practice-test?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=hsk_check) · Try a short unofficial practice set. Record whether each mistake came from vocabulary, listening or timing.
-- [HSK 2 writing](writing.md) · Check the difference between characters you need to recognize and characters you need to write.
+[Compare exam resources](../RESOURCES.md#tests-and-study-plans) for speaking practice, youth tests and reading checks.

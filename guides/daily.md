@@ -2,6 +2,8 @@
 
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · Beginner · 10 minutes
 
+[Order a drink](https://hanzidock.com/learn/order-a-drink?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=daily#conversation) · [Change a plan](https://hanzidock.com/learn/make-a-plan?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=daily#conversation) · [Practice renting and deliveries](living.md)
+
 Read the customer's lines first. Cover them, read the other speaker's question and reply using your own order, number or time.
 
 ## 1. Order a drink · 买饮料
@@ -57,10 +59,9 @@ Notice **还是**. Between two options it asks which one. In your friend's quest
 
 ## Continue
 
-[Explore everyday situations](../RESOURCES.md#everyday-life) such as viewing an apartment, booking an appointment or arranging a delivery.
-
-- [Yoyo Chinese pinyin chart](https://yoyochinese.com/chinese-learning-tools/Mandarin-Chinese-pronunciation-lesson/pinyin-chart-table) · Listen to the sounds in *shǎo* and *chá* and practice the initials.
-- [Pleco](https://www.pleco.com/) · Use the mobile dictionary to check the two readings of 还. Choose the one in 我还在路上.
-- [Mandarin Bean](https://mandarinbean.com/) · Choose a beginner story, listen once and find a time expression.
-- [Chinese Boost](https://www.chineseboost.com/grammar/) · Find a grammar pattern you can use to ask a different question.
+- [Drink practice](https://hanzidock.com/learn/order-a-drink/practice?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=daily) · Repeat the café order with another drink.
+- [还是 and 或者](https://hanzidock.com/confusables/haishi-huozhe?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=daily) · Compare an alternative question with a statement.
 - [HanziDock tone pairs](https://hanzidock.com/tools/tone-trainer?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=daily) · Try tones 3 + 1 as in 少冰 and 2 + 2 as in 红茶.
+- [Dining book preview](https://hanzidock.com/books/mandarin-dining-playbook?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=daily#reader) · Browse the public opening material before considering the paid book.
+
+[Explore everyday situations](../RESOURCES.md#everyday-life) such as viewing an apartment, booking an appointment or arranging a delivery.

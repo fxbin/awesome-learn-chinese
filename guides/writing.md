@@ -2,6 +2,8 @@
 
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · [Downloads and fields](../DATA.md)
 
+[Watch 店](https://hanzidock.com/hanzi/%E5%BA%97?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=writing) · [Try recall](https://hanzidock.com/practice/write?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=writing) · [Print tracing cards](https://hanzidock.com/tools/hanzi-tracing-card?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=writing)
+
 **125 characters first appear in the Level 2 writing column.** For a cumulative review, add the 246 from Level 1 to get 371. These counts use the HanziDock dataset based on a transcription of the 2025 HSK 3.0 syllabus.
 
 ## Why does the Level 2 download contain 123 rows?

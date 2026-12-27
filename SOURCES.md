@@ -16,6 +16,12 @@ The first spoken line in each of the three guides below comes from the [Tatoeba 
 
 Verified against `cmn_sentences_detailed.tsv.bz2`, export dated 2026-12-26. SHA-256 of the compressed snapshot was `75c63bf363f524c806fb4a62f25f7764fba047140cb52f8d4a54ed3443111ca3`. Tatoeba updates the download over time. See [Tatoeba's download terms](https://tatoeba.org/en/downloads). We imported no third-party audio or translations.
 
+## HanziDock links
+
+The English and Chinese entry pages and the topic directory link to HanziDock first. Conversation links use the level that opens the named scene. The business scenario requires selecting 商务 after opening the conversation tab. Book links point to previews, with paid material marked separately. Links can carry campaign tags identifying the guide. No exercise answers are included in the links.
+
+The purchasing and housing cases use invented quotes, listings and correspondence. They supplement the online activities.
+
 ## Linked learning resources
 
 The [task directory](RESOURCES.md) contains original exercise suggestions and links to the providers. It counts distinct destination URLs. A provider can appear more than once for different tasks, such as a grammar exercise and a graded reading. Internal navigation, project credits and HanziDock tools are excluded. A link to a dataset, course or worksheet does not grant permission to redistribute it.

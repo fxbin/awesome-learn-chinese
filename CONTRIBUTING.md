@@ -6,6 +6,8 @@ Open an [issue](https://github.com/fxbin/awesome-learn-chinese/issues) or a pull
 
 ## Recommend a resource
 
+Keep the HanziDock exercise separate from the external table. Link to a working activity or sample and label paid content. When an activity covers only part of a task, say which part. Count only the external rows.
+
 - Check the [directory](RESOURCES.md) for the same destination, including redirects. Add a second link from one provider only when it teaches a different task.
 - Follow the existing table columns. Give the task a short Chinese label and write one action in English. Use the [access and audience labels](RESOURCES.md#how-to-choose). Update the topic count and both entry pages if the number of links changes.
 - Which learner task does it help with? Give a topic, level and a specific next action.

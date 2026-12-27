@@ -2,6 +2,8 @@
 
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · Intermediate · 15 minutes
 
+[Try a minimum order](https://hanzidock.com/business-chinese?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=business#business-sourcing) · [Practice a team update](https://hanzidock.com/business-chinese?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=business#business-work) · [Compare two suppliers](sourcing.md)
+
 You need 200 boxes in Shanghai by Friday. Your supplier says **周五可以发货**. Can you promise your team the boxes will be there on Friday?
 
 ## 1. Arrange a call · 约时间
@@ -54,9 +56,9 @@ Check your arithmetic against 200 × 8 + 50 = 1,650 yuan. If you wrote 周五一
 
 ## Continue
 
-[More business resources](../RESOURCES.md#work-and-trade) cover job interviews, meeting emails, supplier calls and factory visits.
+- [HanziDock business reading](https://hanzidock.com/business-chinese?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=business#business-bct) · Read a meeting notice and check whether the room, time or both have changed. This is an original exercise.
+- [Workplace requests](https://hanzidock.com/guides/how-to-say-no-politely-chinese-workplace?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=business#say-no-via-constraints) · Decline a rush order and suggest another delivery date.
+- [Interview follow-ups](https://hanzidock.com/guides/chinese-hr-interview-questions-subtext?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=business) · Ask a new colleague about a project they finished. For a longer example, see the [interview book preview](https://hanzidock.com/playbook/mandarin-interview?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=business#reader).
+- [Teacher cards](teaching.md#supplier-call) · Negotiate another order with a partner.
 
-- [Business Language Hub](https://businesslanguagehub.com/videos) · Watch the greeting lesson and try a different opening for the call. Video previews are public. Notes require membership.
-- [MDBG](https://www.mdbg.net/chinese/dictionary) · Compare 报价, 单价 and 总价 before drafting a second request.
-- [Business Chinese Test](https://www.chinesetest.cn/BCT) · Check the official BCT format if your workplace asks for a test result.
-- [Teacher cards](teaching.md#supplier-call) · Negotiate another order with a partner who has different information.
+[More business resources](../RESOURCES.md#work-and-trade) cover job interviews, meeting emails, supplier calls and factory visits.

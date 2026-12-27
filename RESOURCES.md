@@ -2,7 +2,9 @@
 
 **中文学习资源目录** · [Learn Chinese](README.md) · [中文导航](README.zh-CN.md) · [Suggest a correction](CONTRIBUTING.md) · [Sources](SOURCES.md)
 
-**137 resources in 13 topics.** Pick a topic, then try one activity. Search this page for an English or Chinese term such as `supplier`, `租房`, `亲子` or `听力`. The HanziDock team selected each resource for the task shown.
+**13 HanziDock practice routes and 137 external resources.** Start with our exercises in each section. The tables list independent sources for further study. Counts cover only those external links. Search for `supplier`, `租房`, `亲子` or `听力`.
+
+每个主题先列 HanziDock 练习，表格保留外部原始来源。下表数字只统计外部入口。
 
 | Choose a topic | 练习目标 | Links |
 |---|---|---:|
@@ -30,11 +32,13 @@
 
 ## Three short practice plans
 
-- **A supplier changes the delivery date** · [Review the order](guides/business.md), choose a [negotiation exercise](#work-and-trade), then run the [two-person supplier call](guides/teaching.md#supplier-call). End with a message that separates dispatch from expected arrival.
-- **A first weekend in a new city** · Choose one [metro map](#travel-and-directions) and one [food delivery lesson](#everyday-life). Tell a friend where to meet and what to order. Change the meeting point halfway through.
-- **A reading lesson for a child** · Pick a [picture book](#children-and-families). Choose two words to act out, then try a [writing activity](#teaching-and-lesson-plans). Ask the child to retell the story using both words.
+- **A supplier changes the delivery date** · [Check quantities](https://hanzidock.com/business-chinese?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#business-sourcing), [compare two quotes](guides/sourcing.md), then run the [two-person supplier call](guides/teaching.md#supplier-call). End with a message that separates dispatch from expected arrival.
+- **A first weekend in a new city** · [Ask for directions](https://hanzidock.com/learn/ask-for-directions?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#conversation) and [discuss a rental](https://hanzidock.com/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#talk-5). Change the meeting point halfway through, then [handle two deliveries](guides/living.md).
+- **A reading lesson for a child** · Start with [a missing book](https://hanzidock.com/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#read-1-2). Ask where the book is, accept an answer in either language, then [make coloring cards](https://hanzidock.com/tools/word-coloring-card?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory) for two objects in the story.
 
 ## Work and trade
+
+**Start on HanziDock** · [Check a two-color order](https://hanzidock.com/business-chinese?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#business-sourcing), [report a headcount](https://hanzidock.com/business-chinese?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#business-work) or [answer one BCT-style question](https://hanzidock.com/business-chinese?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#business-bct). These are public exercises. The complete books are paid. For an interview, use the [30-second introduction](https://hanzidock.com/guides/mandarin-job-interview-self-introduction?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#three-slot-skeleton) and [three interview prompts](https://hanzidock.com/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#talk-6).
 
 **商务与外贸** · Build a supplier call. Use one greeting, ask about the minimum order, then email the terms back. Compare your wording with the [box order](guides/business.md).
 
@@ -57,6 +61,8 @@
 
 ## Everyday life
 
+**Start on HanziDock** · [Order a drink](https://hanzidock.com/learn/order-a-drink?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#conversation) or [move a meeting](https://hanzidock.com/learn/make-a-plan?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#conversation). For a harder conversation, [discuss rent and arrange a viewing](https://hanzidock.com/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#talk-5). The [housing and delivery exercises](guides/living.md) give you numbers and addresses to change.
+
 **在华生活** · Use a fictional address and budget. Start with [tea, parcels and dinner plans](guides/daily.md), then try a call where the other person changes a detail.
 
 | Resource | Task | For | Access | Try this |
@@ -76,6 +82,8 @@
 
 ## Travel and directions
 
+**Start on HanziDock** · [Ask for directions](https://hanzidock.com/learn/ask-for-directions?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#conversation) and [practice checking in](https://hanzidock.com/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#talk-4). The [airport](https://hanzidock.com/books/travel-in-china?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#travel-east-sample), [quiet room](https://hanzidock.com/books/travel-in-china?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#travel-south-sample) and [six-night stay](https://hanzidock.com/books/travel-in-china?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#travel-beijing-sample) are sample lessons from paid travel books. Use the operator links below for actual routes.
+
 **旅游与交通** · Sketch a route from a station to a hotel. Explain one transfer without pointing at the map. Try the [departure board challenge](guides/travel.md).
 
 | Resource | Task | For | Access | Try this |
@@ -93,6 +101,8 @@
 [Topics ↑](#mandarin-resources-by-task)
 
 ## First lessons and pronunciation
+
+**Start on HanziDock** · Hear a syllable on the [pinyin chart](https://hanzidock.com/tools/pinyin-chart?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory), compare [dictionary and spoken tones](https://hanzidock.com/tools/tone-sandhi?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory), then test the contrast in the [tone pair trainer](https://hanzidock.com/tools/tone-trainer?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory).
 
 **入门与发音** · Start with one pair such as 买 and 卖. Listen, imitate and try to hear the difference in a longer sentence.
 
@@ -116,6 +126,8 @@
 
 ## Dictionaries and grammar
 
+**Start on HanziDock** · Compare [还](https://hanzidock.com/hanzi/%E8%BF%98?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory) and [行](https://hanzidock.com/hanzi/%E8%A1%8C?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory) in the character dictionary. Then choose between [还是 and 或者](https://hanzidock.com/confusables/haishi-huozhe?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory) or try [了 and 把](https://hanzidock.com/guides/mandarin-le-and-ba-grammar-explained-simply?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory).
+
 **词典与语法** · Look up 还 in 我还在路上 and 还书. Give a pronunciation and a meaning for each, then verify both in a second source.
 
 | Resource | Task | For | Access | Try this |
@@ -137,6 +149,8 @@
 
 ## Characters and memory
 
+**Start on HanziDock** · Watch [店](https://hanzidock.com/hanzi/%E5%BA%97?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory) and [门](https://hanzidock.com/hanzi/%E9%97%A8?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory), then switch to [writing from memory](https://hanzidock.com/practice/write?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory). Use the [radical index](https://hanzidock.com/radicals?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory) for another character with the same component.
+
 **汉字与复习** · Take 店, 饺 and 留 from the [writing guide](guides/writing.md). Write them once with a model and once with the page closed.
 
 | Resource | Task | For | Access | Try this |
@@ -155,6 +169,8 @@
 [Topics ↑](#mandarin-resources-by-task)
 
 ## Tests and study plans
+
+**Start on HanziDock** · [Compare HSK editions](https://hanzidock.com/hsk/diff?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory), [choose a level for a practice test](https://hanzidock.com/hsk/practice-test?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory) and [rehearse a retelling](https://hanzidock.com/guides/hsk-3-speaking-hskk-and-retelling-tips?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory). Use the exam providers below to check official requirements.
 
 **考试与学习规划** · Check the test and syllabus first. Use the [36 level comparisons](guides/hsk.md) to choose a review set. A word count cannot predict a score.
 
@@ -175,6 +191,8 @@
 [Topics ↑](#mandarin-resources-by-task)
 
 ## Reading and literature
+
+**Start on HanziDock** · Try [breakfast at home](https://hanzidock.com/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#read-1), [a changed meeting time](https://hanzidock.com/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#read-3) or [a library’s overlooked readers](https://hanzidock.com/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#read-6-2). Tap a word, play a sentence and answer the question before moving to a longer external text.
 
 **分级阅读与文学** · Choose a short text and retell it without looking. If you have to translate every sentence, move down a level.
 
@@ -198,6 +216,8 @@
 
 ## Listening and conversation
 
+**Start on HanziDock** · Use [sentence listening](https://hanzidock.com/practice/listen?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory) to reveal the transcript in stages. Then try [shopping](https://hanzidock.com/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#talk-2) or [directions](https://hanzidock.com/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory#talk-3) in a scripted exchange. The optional AI actions are separate from the scripted turns.
+
 **听力与口语** · Play one short turn twice. Write down what you heard, then record your own reply. Use invented personal details when practicing with a stranger.
 
 | Resource | Task | For | Access | Try this |
@@ -218,6 +238,8 @@
 
 ## Film and music
 
+**Start on HanziDock** · Prepare for a clip with [a listening strategy](https://hanzidock.com/guides/mandarin-listening-know-words-miss-sentences?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory) and [a short dictation](https://hanzidock.com/practice/listen?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory). Choose the actual film, programme or song on a media platform below.
+
 **影视与音乐** · Choose a Mandarin soundtrack. Watch thirty seconds with captions, then turn them off. Say a character’s next line in your own words.
 
 | Resource | Task | For | Access | Try this |
@@ -234,6 +256,8 @@
 [Topics ↑](#mandarin-resources-by-task)
 
 ## Children and families
+
+**Start on HanziDock** · Read the [parent guide for mixed-language replies](https://hanzidock.com/guides/child-understands-mandarin-replies-in-english?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory). Try [six family words](https://hanzidock.com/topics/family?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory) and print [coloring cards](https://hanzidock.com/tools/word-coloring-card?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory) for a simple matching game.
 
 **亲子与儿童** · Preview the material as an adult. Let the child choose a picture and name one object. Stop while the activity is still enjoyable.
 
@@ -252,6 +276,8 @@
 
 ## Teaching and lesson plans
 
+**Start on HanziDock** · Use the [first lesson plan](https://hanzidock.com/guides/first-mandarin-lesson-plan?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory), [scan a passage for HSK coverage](https://hanzidock.com/tools/hsk-lesson-prep?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory) or [make bingo cards](https://hanzidock.com/tools/chinese-bingo?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory). The free text scan accepts up to 200 Chinese characters. Try the [printable tracing cards](https://hanzidock.com/tools/hanzi-tracing-card?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory) for individual work.
+
 **教师备课** · Pick one input, one speaking task and one thing to assess. The [role cards](guides/teaching.md) work without a projector or an account.
 
 | Resource | Task | For | Access | Try this |
@@ -269,6 +295,8 @@
 [Topics ↑](#mandarin-resources-by-task)
 
 ## Data and software
+
+**Start on HanziDock** · Check a word in the [vocabulary explorer](https://hanzidock.com/hsk/vocabulary?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory) and test a short passage in [lesson prep](https://hanzidock.com/tools/hsk-lesson-prep?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=directory). For downloadable data use [our CSV and JSON files](DATA.md). The third-party libraries below serve different development tasks.
 
 **数据与开发工具** · For a small experiment, start with one line you wrote yourself. Review each project’s data and software licences separately before sharing derived files.
 

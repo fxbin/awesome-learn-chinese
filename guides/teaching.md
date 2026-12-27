@@ -2,6 +2,8 @@
 
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · Two pair activities · No login, slides or devices needed
 
+[First lesson plan](https://hanzidock.com/guides/first-mandarin-lesson-plan?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=teaching) · [Worksheet generator](https://hanzidock.com/worksheets?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=teaching) · [Class bingo](https://hanzidock.com/tools/chinese-bingo?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=teaching)
+
 Give partners different cards. They can show their notes **after** they finish speaking. In a group of three, the third student records one question and one corrected detail, then takes a speaking role.
 
 ## Tea counter
@@ -94,10 +96,10 @@ Give one point for each observable action. Mark what happened before giving pron
 
 ## Prepare a follow-up lesson
 
-Browse [teacher materials](../RESOURCES.md#teaching-and-lesson-plans) or adapt the task for [family reading](../RESOURCES.md#children-and-families).
+- [Level 2 writing list](writing.md) · Use the five-minute dictation with 送, 票 and 站.
+- [Animated stroke order](https://hanzidock.com/hanzi/%E5%BA%97?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=teaching) · Show 店, then have students write it from memory.
+- [HanziDock lesson prep](https://hanzidock.com/tools/hsk-lesson-prep?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=teaching) · Check vocabulary coverage in a short dialogue. The free scan accepts up to 200 Chinese characters.
+- [Supplier follow-up](sourcing.md) · Give each partner a different quote and have them defend their choice.
+- [Rental practice](living.md) · Assign the roles of agent and tenant, then change one condition.
 
-- [Level 2 writing list](writing.md) · Use the five-minute dictation with the characters 送, 票 and 站.
-- [Hanzi Writer demo](https://hanziwriter.org/demo.html) · Model one character before students try it from memory.
-- [Arch Chinese](https://www.archchinese.com/) · Explore character and worksheet tools. Check access requirements before class.
-- [Du Chinese open texts](https://duchinese.net/l/oer) · Choose one listed reading. Review the site's terms before adapting it. The listed licence covers selected Chinese text only.
-- [HanziDock lesson prep](https://hanzidock.com/tools/hsk-lesson-prep?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=teacher) · Paste a dialogue and check which expressions may need pre-teaching.
+Browse [teacher materials](../RESOURCES.md#teaching-and-lesson-plans) or adapt the task for [family reading](../RESOURCES.md#children-and-families).

@@ -2,6 +2,8 @@
 
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · Beginner to intermediate · 10 minutes
 
+[First-trip checklist](https://hanzidock.com/guides/first-trip-china-mandarin-checklist?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=travel) · [Ask for directions](https://hanzidock.com/learn/ask-for-directions/practice?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=travel) · [Hotel conversation](https://hanzidock.com/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=travel#talk-4)
+
 Your train leaves at 10:20. A friend texts **十点就停止检票了**. What time do you need to be at the gate? All times and locations in these exercises are fictional.
 
 ## 1. Find the gate · 找检票口
@@ -57,9 +59,9 @@ The Nanjing train has yet to depart, but its gate has already closed.
 
 ## Continue
 
-[Explore maps and travel lessons](../RESOURCES.md#travel-and-directions) for taxi pickups, hotel problems and city routes.
+- [Shanghai arrival](https://hanzidock.com/books/travel-in-china?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=travel#travel-east-sample) · Listen for the airport name as a partner reads the sample aloud.
+- [Guangzhou hotel](https://hanzidock.com/books/travel-in-china?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=travel#travel-south-sample) · Ask to change rooms. Then try [a longer Beijing stay](https://hanzidock.com/books/travel-in-china?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=travel#travel-beijing-sample). The first lesson of each book is a public sample.
+- [HSK 4 self-check](hsk.md#try-a-two-minute-check-for-hsk-4) · Practice 安检, 证件 and 座位.
+- Use [China Railway 12306](https://www.12306.cn/en/index.html) to check actual stations and services.
 
-- [China Railway 12306](https://www.12306.cn/en/index.html) · Practice finding your departure and arrival stations. Compare Shanghai and Shanghai Hongqiao before choosing a route.
-- [Wikivoyage Chinese phrasebook](https://en.wikivoyage.org/wiki/Chinese_phrasebook) · Look up a direction you might hear after asking for a gate.
-- [ChinesePod](https://www.chinesepod.com/) · Search the lesson library for hotel or train conversations. Some features require an account or subscription.
-- [HSK 4 self-check](hsk.md#try-a-two-minute-check-for-hsk-4) · Practice 安检, 证件 and 座位 in a different travel setting.
+[Explore maps and travel lessons](../RESOURCES.md#travel-and-directions) for taxi pickups, hotel problems and city routes.

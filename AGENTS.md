@@ -4,7 +4,7 @@ Markdown 提供中英导航与课堂材料。CSV 和 JSON 保存 HSK 数据。
 
 - `README.md` 连接五个主题和原有下载入口。
 - `README.zh-CN.md` 提供中文导航。两份导航共用练习。
-- `RESOURCES.md` 按任务组织第三方资源。两份导航和指南共用主题锚点。按目标网址去重计数。
+- `RESOURCES.md` 每个主题先给出 HanziDock 练习，再按任务列出第三方资源。两份导航和指南共用主题锚点。只统计外部表格内的独立目标网址。
 - [guides/](guides/AGENTS.md) 以生活、工作和旅行任务组织练习。也收录考试和教学材料。
 - `DATA.md` 说明分级下载、字段和差异统计。
 - `words/` 存放 HSK 3.0 分级词表和全量 CSV、JSON。

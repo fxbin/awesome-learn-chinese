@@ -1,5 +1,7 @@
 # Travel Chinese · 旅游中文
 
+**English** · [简体中文](study.zh-CN.md#travel) · [日本語](study.ja.md#travel) · [한국어](study.ko.md#travel) · [Tiếng Việt](study.vi.md#travel) · [ไทย](study.th.md#travel) · [Bahasa Indonesia](study.id.md#travel)
+
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · Beginner to intermediate · 10 minutes
 
 [First-trip checklist](https://hanzidock.com/guides/first-trip-china-mandarin-checklist?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=travel) · [Ask for directions](https://hanzidock.com/learn/ask-for-directions/practice?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=travel) · [Hotel conversation](https://hanzidock.com/practice/reading?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=travel#talk-4)

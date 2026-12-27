@@ -1,6 +1,8 @@
 # HSK 3.0 word lists, characters and HSK 2.0 comparison
 
-[All topics](README.md) / [中文导航](README.zh-CN.md) · [Calculate your review list](guides/hsk.md)
+Language homepages · [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md)
+
+[Calculate your review list](guides/hsk.md)
 
 [Find datasets and software](RESOURCES.md#data-and-software) for segmenting text, adding pinyin and comparing character forms.
 

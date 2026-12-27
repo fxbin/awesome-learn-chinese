@@ -1,5 +1,7 @@
 # Which 125 characters should I practice writing for HSK 2?
 
+**English** · [简体中文](study.zh-CN.md#writing) · [日本語](study.ja.md#writing) · [한국어](study.ko.md#writing) · [Tiếng Việt](study.vi.md#writing) · [ไทย](study.th.md#writing) · [Bahasa Indonesia](study.id.md#writing)
+
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · [Downloads and fields](../DATA.md)
 
 [Watch 店](https://hanzidock.com/hanzi/%E5%BA%97?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=writing) · [Try recall](https://hanzidock.com/practice/write?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=writing) · [Print tracing cards](https://hanzidock.com/tools/hanzi-tracing-card?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=writing)

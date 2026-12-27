@@ -1,6 +1,8 @@
 # Mandarin resources by task
 
-**中文学习资源目录** · [Learn Chinese](README.md) · [中文导航](README.zh-CN.md) · [Suggest a correction](CONTRIBUTING.md) · [Sources](SOURCES.md)
+**English** · [简体中文](RESOURCES.zh-CN.md) · [日本語](RESOURCES.ja.md) · [한국어](RESOURCES.ko.md) · [Tiếng Việt](RESOURCES.vi.md) · [ไทย](RESOURCES.th.md) · [Bahasa Indonesia](RESOURCES.id.md)
+
+**中文学习资源目录** · [Learn Chinese](README.md) · [Suggest a correction](CONTRIBUTING.md) · [Sources](SOURCES.md)
 
 **13 HanziDock practice routes and 137 external resources.** Start with our exercises in each section. The tables list independent sources for further study. Counts cover only those external links. Search for `supplier`, `租房`, `亲子` or `听力`.
 

@@ -1,5 +1,7 @@
 # I studied HSK 2.0. What should I review for HSK 3.0?
 
+**English** · [简体中文](study.zh-CN.md#hsk) · [日本語](study.ja.md#hsk) · [한국어](study.ko.md#hsk) · [Tiếng Việt](study.vi.md#hsk) · [ไทย](study.th.md#hsk) · [Bahasa Indonesia](study.id.md#hsk)
+
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · [Downloads and fields](../DATA.md)
 
 [Vocabulary by level](https://hanzidock.com/hsk/vocabulary?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=hsk) · [Short practice test](https://hanzidock.com/hsk/practice-test?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=hsk) · [Retelling practice](https://hanzidock.com/guides/hsk-3-speaking-hskk-and-retelling-tips?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=hsk)

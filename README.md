@@ -1,6 +1,8 @@
 # Awesome Learn Chinese
 
-**Mandarin for everyday life, travel, business and HSK study** · [中文导航](README.zh-CN.md)
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md)
+
+**Mandarin for everyday life, travel, business and HSK study**
 
 Maintained by [HanziDock](https://hanzidock.com).
 

@@ -1,5 +1,7 @@
 # Mandarin teaching resources · 中文教师资源
 
+**English** · [简体中文](study.zh-CN.md#teaching) · [日本語](study.ja.md#teaching) · [한국어](study.ko.md#teaching) · [Tiếng Việt](study.vi.md#teaching) · [ไทย](study.th.md#teaching) · [Bahasa Indonesia](study.id.md#teaching)
+
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · Two pair activities · No login, slides or devices needed
 
 [First lesson plan](https://hanzidock.com/guides/first-mandarin-lesson-plan?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=teaching) · [Worksheet generator](https://hanzidock.com/worksheets?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=teaching) · [Class bingo](https://hanzidock.com/tools/chinese-bingo?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=teaching)

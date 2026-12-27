@@ -1,10 +1,14 @@
 # Sources and reuse
 
-[English](README.md) · [中文导航](README.zh-CN.md) · [Corrections](CONTRIBUTING.md)
+Language homepages · [English](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md)
+
+[Corrections](CONTRIBUTING.md)
 
 HanziDock maintains this independent collection. The links to HanziDock tools are first-party recommendations. The exercises work without them. Other sites set their own terms, prices and sign-in requirements.
 
 ## Sentence credits
+
+The six localized workbooks repeat the same credited Chinese lines. Japanese, Korean, Vietnamese, Thai and Indonesian translations were prepared for this collection. The directories translate task labels and access notes. External content stays on the original sites. The shared download files keep their English glosses.
 
 The first spoken line in each of the three guides below comes from the [Tatoeba Mandarin export](https://downloads.tatoeba.org/exports/per_language/cmn/). The Chinese wording and punctuation are unchanged. We supplied the pinyin, English translation, dialogue around the line and practice task. The source sentences are available under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). Keep the author, sentence link, licence and a note of any changes with each reused line.
 

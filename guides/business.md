@@ -1,5 +1,7 @@
 # Business Chinese · 商务中文
 
+**English** · [简体中文](study.zh-CN.md#business) · [日本語](study.ja.md#business) · [한국어](study.ko.md#business) · [Tiếng Việt](study.vi.md#business) · [ไทย](study.th.md#business) · [Bahasa Indonesia](study.id.md#business)
+
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · Intermediate · 15 minutes
 
 [Try a minimum order](https://hanzidock.com/business-chinese?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=business#business-sourcing) · [Practice a team update](https://hanzidock.com/business-chinese?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=business#business-work) · [Compare two suppliers](sourcing.md)

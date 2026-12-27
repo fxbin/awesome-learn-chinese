@@ -1,5 +1,7 @@
 # Everyday Chinese · 日常中文
 
+**English** · [简体中文](study.zh-CN.md#daily) · [日本語](study.ja.md#daily) · [한국어](study.ko.md#daily) · [Tiếng Việt](study.vi.md#daily) · [ไทย](study.th.md#daily) · [Bahasa Indonesia](study.id.md#daily)
+
 [All topics](../README.md) / [中文导航](../README.zh-CN.md) · Beginner · 10 minutes
 
 [Order a drink](https://hanzidock.com/learn/order-a-drink?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=daily#conversation) · [Change a plan](https://hanzidock.com/learn/make-a-plan?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=daily#conversation) · [Practice renting and deliveries](living.md)

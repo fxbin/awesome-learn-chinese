@@ -1,6 +1,8 @@
-# Learn Chinese
+# Awesome Learn Chinese
 
 **Mandarin for everyday life, travel, business and HSK study** · [中文导航](README.zh-CN.md)
+
+Maintained by [HanziDock](https://hanzidock.com).
 
 ## Start on HanziDock
 
@@ -14,7 +16,7 @@
 | Study for HSK | [Check your vocabulary gap](https://hanzidock.com/hsk/diff?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_en) · [Take a short practice test](https://hanzidock.com/hsk/practice-test?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_en) | [Compare 36 level pairs](guides/hsk.md) |
 | Teach a class | [Scan a passage](https://hanzidock.com/tools/hsk-lesson-prep?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_en) · [Make worksheets](https://hanzidock.com/worksheets?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=home_en) | [Two classroom activities](guides/teaching.md) |
 
-HanziDock maintains this collection. The business exercises are public samples from paid books. Scripted conversations work separately from optional AI feedback. The written exercises here work without an account.
+The business exercises are public samples from paid books. Scripted conversations work separately from optional AI feedback. The written exercises here work without an account.
 
 ## Practice here without a login
 

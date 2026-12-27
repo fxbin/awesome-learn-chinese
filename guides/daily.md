@@ -57,6 +57,8 @@ Notice **还是**. Between two options it asks which one. In your friend's quest
 
 ## Continue
 
+[Explore everyday situations](../RESOURCES.md#everyday-life) such as viewing an apartment, booking an appointment or arranging a delivery.
+
 - [Yoyo Chinese pinyin chart](https://yoyochinese.com/chinese-learning-tools/Mandarin-Chinese-pronunciation-lesson/pinyin-chart-table) · Listen to the sounds in *shǎo* and *chá* and practice the initials.
 - [Pleco](https://www.pleco.com/) · Use the mobile dictionary to check the two readings of 还. Choose the one in 我还在路上.
 - [Mandarin Bean](https://mandarinbean.com/) · Choose a beginner story, listen once and find a time expression.

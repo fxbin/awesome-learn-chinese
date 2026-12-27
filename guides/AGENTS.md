@@ -9,6 +9,7 @@
 - `teaching.md` 提供双人信息差任务、核对答案和评分标准。
 - `writing.md` 按书写列筛选二级字表，供听写课选字。
 
+六篇指南通过[资源目录](../RESOURCES.md)链接第三方练习。
 例句署名与原句放在一起。改动后核对 [来源表](../SOURCES.md)。
 
 [PROTOCOL]: Update this header on change, then check AGENTS.md

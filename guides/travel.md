@@ -57,6 +57,8 @@ The Nanjing train has yet to depart, but its gate has already closed.
 
 ## Continue
 
+[Explore maps and travel lessons](../RESOURCES.md#travel-and-directions) for taxi pickups, hotel problems and city routes.
+
 - [China Railway 12306](https://www.12306.cn/en/index.html) · Practice finding your departure and arrival stations. Compare Shanghai and Shanghai Hongqiao before choosing a route.
 - [Wikivoyage Chinese phrasebook](https://en.wikivoyage.org/wiki/Chinese_phrasebook) · Look up a direction you might hear after asking for a gate.
 - [ChinesePod](https://www.chinesepod.com/) · Search the lesson library for hotel or train conversations. Some features require an account or subscription.

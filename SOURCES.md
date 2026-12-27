@@ -18,6 +18,8 @@ Verified against `cmn_sentences_detailed.tsv.bz2`, export dated 2026-12-26. SHA-
 
 ## Linked learning resources
 
+The [task directory](RESOURCES.md) contains original exercise suggestions and links to the providers. It counts distinct destination URLs. A provider can appear more than once for different tasks, such as a grammar exercise and a graded reading. Internal navigation, project credits and HanziDock tools are excluded. A link to a dataset, course or worksheet does not grant permission to redistribute it.
+
 The resource notes in each guide explain how to use the linked site for a specific task. We link to the original lessons, tools and exam specifications. We have not republished their readings, videos, exam papers, illustrations or recordings.
 
 For example, [Du Chinese](https://duchinese.net/l/oer) identifies particular Chinese texts under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Its notice excludes audio and translations. This collection links to the selection and does not include those texts.

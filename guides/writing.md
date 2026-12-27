@@ -24,6 +24,8 @@ To reproduce the list, open the [full character CSV](../characters/hsk3-all-char
 
 ## Copy a row for handwriting practice
 
+[Compare handwriting tools](../RESOURCES.md#characters-and-memory) for stroke order, tracing and recall.
+
 These are ten-character groups in file order, with five in the last group. The group numbers are only for tracking practice. Copy a row onto blank grid paper or paste it into the [HanziDock worksheet generator](https://hanzidock.com/worksheets?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=writing_l2). The free custom sheet accepts up to ten distinct characters.
 
 | Group | Characters | Group | Characters |

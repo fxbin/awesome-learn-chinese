@@ -94,6 +94,8 @@ Give one point for each observable action. Mark what happened before giving pron
 
 ## Prepare a follow-up lesson
 
+Browse [teacher materials](../RESOURCES.md#teaching-and-lesson-plans) or adapt the task for [family reading](../RESOURCES.md#children-and-families).
+
 - [Level 2 writing list](writing.md) · Use the five-minute dictation with the characters 送, 票 and 站.
 - [Hanzi Writer demo](https://hanziwriter.org/demo.html) · Model one character before students try it from memory.
 - [Arch Chinese](https://www.archchinese.com/) · Explore character and worksheet tools. Check access requirements before class.

@@ -2,6 +2,17 @@
 
 [English](README.md) · [词表与数据说明](DATA.md) · [来源与授权](SOURCES.md) · [参与共建](CONTRIBUTING.md)
 
+**[按任务找资源 · 13 个主题，137 个入口](RESOURCES.md)**。每项都有中文任务词、适用人群、访问提示和一条英文练习建议。
+
+| 想练什么 | 直接进入 |
+|---|---|
+| 工作与生活 | [商务外贸](RESOURCES.md#work-and-trade) · [在华生活](RESOURCES.md#everyday-life) · [旅行交通](RESOURCES.md#travel-and-directions) |
+| 打好基础 | [入门发音](RESOURCES.md#first-lessons-and-pronunciation) · [词典语法](RESOURCES.md#dictionaries-and-grammar) · [汉字复习](RESOURCES.md#characters-and-memory) · [考试规划](RESOURCES.md#tests-and-study-plans) |
+| 找阅读和影音材料 | [分级读物与文学](RESOURCES.md#reading-and-literature) · [播客与口语](RESOURCES.md#listening-and-conversation) · [影视与音乐](RESOURCES.md#film-and-music) |
+| 在家、在课堂或做项目 | [亲子阅读](RESOURCES.md#children-and-families) · [教师备课](RESOURCES.md#teaching-and-lesson-plans) · [数据与工具](RESOURCES.md#data-and-software) |
+
+## 直接开始练习
+
 今天想用中文做什么？从下面选一项，先试着说，再对照示例。场景对话提供简体中文、拼音和英文。讲解以英文为主，教师可以直接截取中文台词做课堂练习。
 
 | 主题 | 今天能练什么 | 入口 |

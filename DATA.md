@@ -2,6 +2,8 @@
 
 [All topics](README.md) / [中文导航](README.zh-CN.md) · [Calculate your review list](guides/hsk.md)
 
+[Find datasets and software](RESOURCES.md#data-and-software) for segmenting text, adding pinyin and comparing character forms.
+
 The 2025 syllabus dataset has 10,896 distinct written forms and 3,088 characters. Files by level contain **only first appearances**. Combine rows from Levels 1 through 4 for the cumulative Level 4 list.
 
 Character downloads are grouped by **recognition** level. The second character count comes from the writing column of the full table. For example, [the 125 Level 2 writing characters](guides/writing.md) come from three recognition files.

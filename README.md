@@ -2,6 +2,8 @@
 
 **Mandarin for everyday life, travel, business and HSK study** · [中文导航](README.zh-CN.md)
 
+[**Browse 137 learning resources →**](RESOURCES.md) · [Work](RESOURCES.md#work-and-trade) · [Living in China](RESOURCES.md#everyday-life) · [Podcasts](RESOURCES.md#listening-and-conversation) · [Books](RESOURCES.md#reading-and-literature) · [Film and music](RESOURCES.md#film-and-music) · [Kids](RESOURCES.md#children-and-families) · [Teachers](RESOURCES.md#teaching-and-lesson-plans)
+
 Practice a conversation, teach a short class or download the data behind an HSK comparison. Start with one task. Each conversation has simplified Chinese, pinyin, an English translation and a challenge you can check yourself.
 
 | I want to… | Open | Time |
@@ -51,6 +53,8 @@ For old Level 4 to new Level 4, 1,095 of 1,978 written forms overlap. [Check the
 [Moved forms](diff/moved-words.csv) · [New forms](diff/new-words.csv) · [Removed forms](diff/removed-words.csv) · [Counting rules, schemas and downloads](DATA.md)
 
 ## Choose a practice resource
+
+The [full directory](RESOURCES.md) groups links by what you want to do. Start with the [three short practice plans](RESOURCES.md#three-short-practice-plans) or jump to [pronunciation](RESOURCES.md#first-lessons-and-pronunciation), [grammar](RESOURCES.md#dictionaries-and-grammar), [handwriting](RESOURCES.md#characters-and-memory) or [software and data](RESOURCES.md#data-and-software).
 
 | For this task | Try this |
 |---|---|

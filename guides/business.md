@@ -54,6 +54,8 @@ Check your arithmetic against 200 × 8 + 50 = 1,650 yuan. If you wrote 周五一
 
 ## Continue
 
+[More business resources](../RESOURCES.md#work-and-trade) cover job interviews, meeting emails, supplier calls and factory visits.
+
 - [Business Language Hub](https://businesslanguagehub.com/videos) · Watch the greeting lesson and try a different opening for the call. Video previews are public. Notes require membership.
 - [MDBG](https://www.mdbg.net/chinese/dictionary) · Compare 报价, 单价 and 总价 before drafting a second request.
 - [Business Chinese Test](https://www.chinesetest.cn/BCT) · Check the official BCT format if your workplace asks for a test result.

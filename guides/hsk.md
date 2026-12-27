@@ -74,6 +74,8 @@ Dataset `2025-syllabus-14c1d837177aca35`. To verify a cell, look up `crossMatrix
 
 ## Choose a different kind of practice
 
+[Compare exam resources](../RESOURCES.md#tests-and-study-plans) for speaking practice, youth tests and reading checks.
+
 - [Chinese Test Service](https://www.chinesetest.cn/HSK) · Check the test description and format for your target level.
 - [Mandarin Bean](https://mandarinbean.com/) · Find a graded story and circle three forms from your review list.
 - [HanziDock practice test](https://hanzidock.com/hsk/practice-test?utm_source=github&utm_medium=referral&utm_campaign=awesome_learn_chinese&utm_content=hsk_check) · Try a short unofficial practice set. Record whether each mistake came from vocabulary, listening or timing.

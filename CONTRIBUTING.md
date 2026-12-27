@@ -6,6 +6,8 @@ Open an [issue](https://github.com/fxbin/awesome-learn-chinese/issues) or a pull
 
 ## Recommend a resource
 
+- Check the [directory](RESOURCES.md) for the same destination, including redirects. Add a second link from one provider only when it teaches a different task.
+- Follow the existing table columns. Give the task a short Chinese label and write one action in English. Use the [access and audience labels](RESOURCES.md#how-to-choose). Update the topic count and both entry pages if the number of links changes.
 - Which learner task does it help with? Give a topic, level and a specific next action.
 - Link to the original lesson or tool. Note sign-in, fees and any relationship you have with the provider.
 - Write your own short description. If you want to include material here, provide its author, source, applicable terms and any changes. Use just the link when reuse terms are unclear.
